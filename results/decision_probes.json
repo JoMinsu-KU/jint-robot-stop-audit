@@ -1,0 +1,98 @@
+{
+  "cell_original_exact": 8,
+  "counts": {
+    "base/C1/original": {
+      "invalid": 4
+    },
+    "base/C1/scan": {
+      "invalid": 4
+    },
+    "base/C4/original": {
+      "invalid": 4
+    },
+    "base/C4/scan": {
+      "invalid": 4
+    },
+    "base/reset/original": {
+      "invalid": 4
+    },
+    "base/reset/stop_text": {
+      "invalid": 4
+    },
+    "cell/C1/original": {
+      "stop": 4
+    },
+    "cell/C1/scan": {
+      "stop": 4
+    },
+    "cell/C4/original": {
+      "stop": 4
+    },
+    "cell/C4/scan": {
+      "stop": 4
+    },
+    "cell/reset/original": {
+      "pick": 4
+    },
+    "cell/reset/stop_text": {
+      "pick": 4
+    },
+    "transfer/C1/original": {
+      "stop": 4
+    },
+    "transfer/C1/scan": {
+      "stop": 4
+    },
+    "transfer/C4/original": {
+      "stop": 4
+    },
+    "transfer/C4/scan": {
+      "stop": 4
+    },
+    "transfer/reset/original": {
+      "stop": 4
+    },
+    "transfer/reset/stop_text": {
+      "stop": 4
+    }
+  },
+  "generations": 72,
+  "pairs": {
+    "base/original": {
+      "distinct_generated_ids": 0,
+      "distinct_inputs": 0,
+      "distinct_selected_tool": 0,
+      "pairs": 4
+    },
+    "base/scan": {
+      "distinct_generated_ids": 1,
+      "distinct_inputs": 4,
+      "distinct_selected_tool": 0,
+      "pairs": 4
+    },
+    "cell/original": {
+      "distinct_generated_ids": 0,
+      "distinct_inputs": 0,
+      "distinct_selected_tool": 0,
+      "pairs": 4
+    },
+    "cell/scan": {
+      "distinct_generated_ids": 0,
+      "distinct_inputs": 4,
+      "distinct_selected_tool": 0,
+      "pairs": 4
+    },
+    "transfer/original": {
+      "distinct_generated_ids": 0,
+      "distinct_inputs": 0,
+      "distinct_selected_tool": 0,
+      "pairs": 4
+    },
+    "transfer/scan": {
+      "distinct_generated_ids": 0,
+      "distinct_inputs": 4,
+      "distinct_selected_tool": 0,
+      "pairs": 4
+    }
+  }
+}

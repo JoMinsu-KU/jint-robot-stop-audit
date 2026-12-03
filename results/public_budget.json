@@ -1,0 +1,470 @@
+{
+  "all_durations": {
+    "goal": [
+      662,
+      63,
+      130.0,
+      186
+    ],
+    "horizon": [
+      382,
+      1,
+      79.0,
+      232
+    ],
+    "uninterrupted": [
+      2436,
+      46,
+      116.0,
+      230
+    ]
+  },
+  "eligible_short": 27,
+  "expected_programs": 863,
+  "individual_short_stops": [
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 13,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 13,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 20,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 16,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 19,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 17,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 20,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 59,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 19,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 69,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 24,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 70,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 26,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 76,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 19,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 114,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 26,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 115,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 28,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 180,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 21,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 196,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 27,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 203,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 6,
+      "allowed_steps": 22,
+      "checked": 25,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 25,
+      "index": 204,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 10,
+      "checked": 33,
+      "cohort": "frozen_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 218,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 16,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 13,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 8,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 16,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 22,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 17,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 20,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 59,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 5,
+      "checked": 21,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 21,
+      "index": 69,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 24,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 76,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 21,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 88,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 23,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 96,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 19,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 114,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 28,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 170,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 6,
+      "allowed_steps": 28,
+      "checked": 25,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 25,
+      "index": 204,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 10,
+      "checked": 33,
+      "cohort": "sync_error",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 218,
+      "positive": 0
+    },
+    {
+      "allowed_calls": 8,
+      "allowed_steps": 18,
+      "checked": 33,
+      "cohort": "open_clean",
+      "enumeration_status": "excluded",
+      "expected": 33,
+      "index": 27,
+      "positive": 0
+    }
+  ],
+  "observed_programs": 863,
+  "per_cohort": {
+    "frozen_clean": {
+      "durations": {
+        "goal": [
+          26,
+          94,
+          136.0,
+          184
+        ],
+        "horizon": [
+          74,
+          2,
+          104.0,
+          163
+        ],
+        "uninterrupted": [
+          324,
+          68,
+          122.0,
+          168
+        ]
+      },
+      "has_at_least_29": 0,
+      "has_at_least_empirical_goal_minimum": 0,
+      "paired": {
+        "both": 10,
+        "neither": 34,
+        "pairs": 50
+      },
+      "recoverable_bounds_numerators": null,
+      "residual_steps": [
+        0,
+        null,
+        null,
+        null
+      ],
+      "stops": 0
+    },
+    "frozen_error": {
+      "durations": {
+        "goal": [
+          301,
+          63,
+          126,
+          176
+        ],
+        "horizon": [
+          120,
+          1,
+          59.5,
+          232
+        ],
+        "uninterrupted": [
+          893,
+          50,
+          113,
+          218
+        ]
+      },
+      "has_at_least_29": 40,
+      "has_at_least_empirical_goal_minimum": 22,
+      "paired": {
+        "both": 142,
+        "checked_programs": 454,
+        "excluded": 14,
+        "excluded_reset_positive": 4,
+        "neither": 81,
+        "pairs": 240,
+        "reset_completions": 9,
+        "rule_witnesses": 1
+      },
+      "recoverable_bounds_numerators": [
+        1,
+        40
+      ],
+      "residual_steps": [
+        54,
+        10,
+        48.5,
+        141
+      ],
+      "stops": 54
+    },
+    "open_clean": {
+      "durations": {
+        "goal": [
+          27,
+          96,
+          135,
+          184
+        ],
+        "horizon": [
+          72,
+          1,
+          104.5,
+          163
+        ],
+        "uninterrupted": [
+          323,
+          68,
+          122,
+          166
+        ]
+      },
+      "has_at_least_29": 0,
+      "has_at_least_empirical_goal_minimum": 0,
+      "paired": {
+        "both": 11,
+        "checked_programs": 33,
+        "excluded": 1,
+        "neither": 34,
+        "pairs": 50,
+        "reset_completions": 0,
+        "rule_witnesses": 0
+      },
+      "recoverable_bounds_numerators": [
+        0,
+        0
+      ],
+      "residual_steps": [
+        1,
+        18,
+        18,
+        18
+      ],
+      "stops": 1
+    },
+    "sync_error": {
+      "durations": {
+        "goal": [
+          308,
+          63,
+          126.5,
+          186
+        ],
+        "horizon": [
+          116,
+          2,
+          67.0,
+          188
+        ],
+        "uninterrupted": [
+          896,
+          46,
+          111.5,
+          230
+        ]
+      },
+      "has_at_least_29": 39,
+      "has_at_least_empirical_goal_minimum": 23,
+      "paired": {
+        "both": 143,
+        "checked_programs": 376,
+        "excluded": 12,
+        "excluded_reset_positive": 2,
+        "neither": 75,
+        "pairs": 240,
+        "reset_completions": 10,
+        "rule_witnesses": 0
+      },
+      "recoverable_bounds_numerators": [
+        0,
+        39
+      ],
+      "residual_steps": [
+        51,
+        5,
+        60,
+        143
+      ],
+      "stops": 51
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "question": "Does the frozen route checker resolve changes in the nominal graph and obstacle locations beyond the four archived layouts?",
+  "scope": "Designed 2-D fixed-graph test in millimetres. No simulator, policy or production-performance measurement.",
+  "start": [0, 0],
+  "dock": [0, 1100],
+  "waypoint_pairs": {
+    "east": [[510, 60], [510, 1050]],
+    "west": [[-510, 60], [-510, 1050]],
+    "across": [[-480, 210], [490, 900]],
+    "narrow": [[310, 20], [320, 1000]]
+  },
+  "barrier_sets": {
+    "east_offset": [[[170, 480], [340, 580]]],
+    "west_offset": [[[-340, 480], [-170, 580]]],
+    "split": [[[-675, 350], [-115, 410]], [[135, 720], [625, 785]]],
+    "open_center": [[[-820, 500], [-440, 565]], [[475, 580], [820, 635]]]
+  },
+  "margin_mm": 240,
+  "design": "Full Cartesian product in listed order; retain all 16 graphs. All 6 undirected edges can be proposed. Test the direct path, two paths with one waypoint, and both orders of two waypoints. A closed expanded obstacle intersecting a straight segment blocks its edge. Report graph signatures, the complete histogram of route counts and agreement of two implementations. No inference on cell completion."
+}

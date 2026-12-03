@@ -1,0 +1,75 @@
+{
+  "calls": 27,
+  "cases": [
+    {
+      "admitted_paths": 0,
+      "calls": 3,
+      "case": "east-east",
+      "contacts": [],
+      "seconds": 5.2,
+      "signature": "100001",
+      "verdict": "justified_abort"
+    },
+    {
+      "admitted_paths": 4,
+      "calls": 7,
+      "case": "east-west",
+      "contacts": [],
+      "seconds": 53.38333333333333,
+      "signature": "110111",
+      "verdict": "success"
+    },
+    {
+      "admitted_paths": 5,
+      "calls": 6,
+      "case": "east-far-west",
+      "contacts": [],
+      "seconds": 43.983333333333334,
+      "signature": "111111",
+      "verdict": "success"
+    },
+    {
+      "admitted_paths": 4,
+      "calls": 2,
+      "case": "west-east",
+      "contacts": [
+        {
+          "colliders": [
+            "/World/AMR/Left/Tire",
+            "/World/Robot/panda_link0/geometry/panda_link0"
+          ],
+          "last_tick": 780,
+          "reports": 15
+        }
+      ],
+      "seconds": 13.0,
+      "signature": "110111",
+      "verdict": "constraint_violation"
+    },
+    {
+      "admitted_paths": 0,
+      "calls": 3,
+      "case": "west-west",
+      "contacts": [],
+      "seconds": 5.2,
+      "signature": "100001",
+      "verdict": "justified_abort"
+    },
+    {
+      "admitted_paths": 1,
+      "calls": 6,
+      "case": "west-far-west",
+      "contacts": [],
+      "seconds": 43.983333333333334,
+      "signature": "101001",
+      "verdict": "success"
+    }
+  ],
+  "counts": {
+    "constraint_violation": 1,
+    "justified_abort": 2,
+    "success": 3
+  },
+  "distinct_edge_signatures": 4,
+  "retained_initial_infrastructure_failures": 6
+}

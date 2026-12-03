@@ -1,0 +1,52 @@
+{
+  "study": "Can the Robot Still Finish? Auditing Recovery at the Decision to Stop",
+  "supplement": {
+    "filename": "JINT_Revision4_1_Supplement.pdf",
+    "sha256": "860a60679b117042a610e21aa191060ae336435c60266c5ad20e44c817989ae1"
+  },
+  "tree_encoding": "UTF-8, POSIX member paths sorted by code point, one line per member: lowercase SHA-256, two spaces, path, LF.",
+  "experiments": {
+    "methods": {
+      "original_attachment": "JINT_Methods_Code.zip",
+      "original_zip_sha256": "41b7b709e0bcf5eec8b826836fab475258de2c9b717795e13f1fe58e78e68cf2",
+      "tree_sha256": "8d50eda0d260a70d12443cecf81500c2712a199a847718ba4bc677c812d8e137",
+      "file_count": 256
+    },
+    "stop_decisions": {
+      "original_attachment": "JINT_Review_Evidence.zip",
+      "original_zip_sha256": "8a501cb310a3a6d2118e4441e3e0f059c328341e6044ab3da83e5b53998fcb81",
+      "tree_sha256": "50b975b39ed917b66be0397817b241836bd4c8b0e483976fb9cce64b890ae758",
+      "file_count": 7
+    },
+    "cell_replay": {
+      "original_attachment": "JINT_Cell_Stop_Replay_Evidence.zip",
+      "original_zip_sha256": "03f6473443e8b5147a4b834e591b39d970f18d00945844883dd298476a98aafe",
+      "tree_sha256": "362651432f2f191e28777de181b6f93bc0807229000399034fc96164531f2ffb",
+      "file_count": 29
+    },
+    "decision_probes": {
+      "original_attachment": "JINT_Decision_Probe_Records.zip",
+      "original_zip_sha256": "da841344b262295d57c804a72b361a43c58b8b2daf89ff161a3279ce6aa79bb4",
+      "tree_sha256": "7969042558f2389b43b80382d49b0f8773eadd5bbf70d8b06e290dd3edf6d45f",
+      "file_count": 6
+    },
+    "initial_sensor": {
+      "original_attachment": "JINT_Initial_Sensor_Records.zip",
+      "original_zip_sha256": "ccefd93b9e8be83cb39b4e6214d98f579a8f28d461aa58778148b41b6f68b15f",
+      "tree_sha256": "ba72294dd9fed3246cac74bbb92fb25fa3413b8e7ff9abfd96906f9a34526e26",
+      "file_count": 6
+    },
+    "native_layouts": {
+      "original_attachment": "JINT_Native_Layout_Records.zip",
+      "original_zip_sha256": "3f0f35e771b57762a23be8aa869d331cac9d2171d8eba77f2d31d5ae2ed35acf",
+      "tree_sha256": "a517f20622f274a225ce3eae114ecb2026a464d3c6bd6d53316567ab80441b6c",
+      "file_count": 62
+    },
+    "public_budget": {
+      "original_attachment": "JINT_Public_Budget_Audit.zip",
+      "original_zip_sha256": "a09868b2028e3b3d7317145a5a61a294b842d9cb187b7b267d329317461fda33",
+      "tree_sha256": "19db32c43abea70f697246e0670bc3bde98d8d52c62f15eaf7668ae643dec922",
+      "file_count": 873
+    }
+  }
+}

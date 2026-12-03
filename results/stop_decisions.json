@@ -1,0 +1,139 @@
+{
+  "cell_stop_adjudication": {
+    "cell_pinn": {
+      "episodes": 24,
+      "stops": 20,
+      "undetermined": 16,
+      "warrant": 4,
+      "witnessed": 0
+    },
+    "forced": {
+      "episodes": 32,
+      "stops": 24,
+      "undetermined": 4,
+      "warrant": 12,
+      "witnessed": 8
+    },
+    "natural": {
+      "episodes": 96,
+      "stops": 96,
+      "undetermined": 32,
+      "warrant": 0,
+      "witnessed": 64
+    },
+    "rule": {
+      "episodes": 24,
+      "stops": 8,
+      "undetermined": 0,
+      "warrant": 8,
+      "witnessed": 0
+    }
+  },
+  "five_first_actions": {
+    "frozen_clean": {
+      "any": 0,
+      "branches": 0,
+      "rule": 0,
+      "stops": 0
+    },
+    "frozen_error": {
+      "any": 1,
+      "branches": 270,
+      "rule": 1,
+      "stops": 54
+    },
+    "open_clean": {
+      "any": 0,
+      "branches": 5,
+      "rule": 0,
+      "stops": 1
+    },
+    "sync_error": {
+      "any": 0,
+      "branches": 255,
+      "rule": 0,
+      "stops": 51
+    }
+  },
+  "late_rule_interventions": {
+    "frozen_clean": {
+      "call_limit": 0,
+      "episodes": 50,
+      "matched": 0,
+      "recovered": 0,
+      "step_limit": 0
+    },
+    "frozen_error": {
+      "call_limit": 5,
+      "episodes": 240,
+      "matched": 54,
+      "recovered": 1,
+      "step_limit": 48
+    },
+    "open_clean": {
+      "call_limit": 0,
+      "episodes": 50,
+      "matched": 1,
+      "recovered": 0,
+      "step_limit": 1
+    },
+    "sync_error": {
+      "call_limit": 4,
+      "episodes": 240,
+      "matched": 51,
+      "recovered": 0,
+      "step_limit": 47
+    }
+  },
+  "new_cell_continuations": {
+    "issue_time_after_interventions": {
+      "undetermined": 4,
+      "warrant": 4,
+      "witnessed": 12
+    },
+    "per_condition": {
+      "C0": {
+        "completed": 2,
+        "eligible": 2,
+        "later_warrant": 0,
+        "matched": 2,
+        "unmatched": 0
+      },
+      "C1": {
+        "completed": 4,
+        "eligible": 4,
+        "later_warrant": 0,
+        "matched": 4,
+        "unmatched": 0
+      },
+      "C2": {
+        "completed": 4,
+        "eligible": 4,
+        "later_warrant": 0,
+        "matched": 4,
+        "unmatched": 0
+      },
+      "C3": {
+        "completed": 2,
+        "eligible": 2,
+        "later_warrant": 0,
+        "matched": 2,
+        "unmatched": 0
+      },
+      "C4": {
+        "completed": 0,
+        "eligible": 4,
+        "later_warrant": 4,
+        "matched": 4,
+        "unmatched": 0
+      },
+      "C5": {
+        "completed": 0,
+        "eligible": 4,
+        "later_warrant": 4,
+        "matched": 4,
+        "unmatched": 0
+      }
+    }
+  }
+}

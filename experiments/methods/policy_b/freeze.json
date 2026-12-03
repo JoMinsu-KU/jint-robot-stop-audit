@@ -1,0 +1,13 @@
+{
+  "active_policy_sha256": "d84745c019f0f2641e800956ccc68aafeac2b56bf50bc752785a9733458b8230",
+  "dev_smoke_evidence_sha256": "ce783cfdd33f316c19bb635412070c50ab3fde694907cfecfa8480df2b74a798",
+  "files": {
+    "frozen_source/files.py": "2071369ed89002efab5f52315cea8985a472eba5d9509e168482434f853ad631",
+    "frozen_source/policy.py": "2ec9dadbd13f2eca5a9e06bc327664fdd2846479974cfb4b91d8222d221f6446",
+    "qwen_bridge.py": "8217fa4f2cfaaccfb3668719503c4e5f416047a5a232139e3ec755bdf4a3142d",
+    "run_arm.py": "0c4b03cf94f2cce29c013941aa7003e9e4975324cfd5437c4d8f58e6958fc4ec"
+  },
+  "final_released_scene_used_in_refinement": false,
+  "schema": "JINT-B1-external-policy-freeze-v1",
+  "utc": "2026-12-03T09:57:24.557150+00:00"
+}

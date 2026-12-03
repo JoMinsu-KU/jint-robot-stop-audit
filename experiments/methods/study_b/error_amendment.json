@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-03T10:11:17.790997+00:00",
+  "wrapper_sha256": "9abd6ee1c2c354666d1f807b6d65773dfaaeb456766839b1acad574cb83c9eef",
+  "crosswalk_sha256": "36f76571a38231d42bac161d2dc3c6423094dda03a4b4716d93e6858a9534382",
+  "analysis_plan": "All same 240 paired error scenes, identical frozen policy/skills/observation/steps. Only the state restoration calls change to official authored set_sim_state_flat (including forced controller synchronization) before the official one neutral step. Repeat A/W, W/240 and completion without pooling with direct reset. Four inspected outcome-free initialization checks motivated the change. This procedure amendment was made after original rule cohort completion, before any policy was run on the synchronized error states.",
+  "training_reset_diagnostic": "65a269b4ad862a4277e7cefa8b2f426398ecc8af972a9633ceff55f5e1660903",
+  "joint_freeze_sha256": "8fc3ba436f2d0fdda5e9d0e3fcf2668d4c69927948442ff7f318f0a779dac796"
+}

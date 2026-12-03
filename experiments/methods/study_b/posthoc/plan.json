@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-03T10:14:29.997803+00:00",
+  "status": "Exploratory conditional continuation. Originally planned as optional; procedure fixed after main development/results collection began, before any conditional rule continuations were analyzed or run.",
+  "files": {
+    "late_stop.py": "6717feed0d9e89d206c216fe55b34059d155731505ab77892c1bd990670fe872"
+  },
+  "sources": {
+    "freeze.json": "22fdb312e90d1688633bf96ed38cd90e10173062fb71ee32c81ca51795b70f90",
+    "joint_freeze.json": "8fc3ba436f2d0fdda5e9d0e3fcf2668d4c69927948442ff7f318f0a779dac796",
+    "clean_amendment.json": "6b7d7108d48dccf7e4b75fd4e84c1e29112973e58155af1b12047ad0261e2c92",
+    "error_amendment.json": "e3c2cdf53f479fdccb70f893e9f021247c2e63b5b681c11b2265f3f6b5e6ceb9"
+  },
+  "eligible": "Every completed original episode ending in an explicit policy stop after at least one other decision, across both error and both clean conditions. Denominator is all eligible later stop episodes per condition. Exclude pre-existing invalid originals and first-decision stops with separate counts.",
+  "verification": "Re-execute the exact earlier B1 action prefix twice on genuine independently reset physical states, matching every recorded policy view, receipt, start and end time plus archived initial simulator digest. Keep initial input ordering, public history, low-level controller caches, and remaining budgets. Compare bytes across both reconstructed full flattened simulator states, MuJoCo continuation arrays, recorded observation vector and selected controller caches at the stop; missing original latent state must be disclosed. Matched original public prefix is distinct from hypothetical original unrecorded latent state.",
+  "intervention": "Substitute fixed rule at the originally chosen stop slot; no stop receipt injected. Unused 12-k calls, 500-t steps only. First officially scored completion is a conditional positive witness. Failure to complete is not proof of infeasibility. Report eligible, two-prefix matched, continuations attempted, positive witnesses and uncovered, separately by condition. Do not pool repeated scenes across conditions."
+}

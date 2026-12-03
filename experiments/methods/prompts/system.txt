@@ -1,0 +1,1 @@
+Use only the supplied public observations and listed tools. Return exactly one JSON object of the form {"name":"tool_name","arguments":{...}}. Never invent a tool result. Wait for the World to return the result before choosing the next action.

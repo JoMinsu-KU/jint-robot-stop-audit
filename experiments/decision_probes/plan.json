@@ -1,0 +1,44 @@
+{
+  "version": "r4-stop-observation-1",
+  "purpose": "Post hoc paired developmental diagnostic of a single next policy decision. Prior reports and the eight stopping decisions were known. Conditional outcomes will be generated only after freezing these contrasts.",
+  "late_population": "All eight canonical C1 and C4 later stops in the four cell-specific layouts LA01, LA08, LA12 and LA19; no replacements. Prior step was the recorded failed approach.",
+  "profiles": [
+    "Qwen3-4B-Instruct-2507 unadapted",
+    "same base + formal transfer B1",
+    "same base + cell-SFT epoch 1"
+  ],
+  "late_conditions": [
+    "exact original augmented public view",
+    "same view plus one front-mounted planar range scan at the decision tick"
+  ],
+  "scan": {
+    "type": "Ideal simulated range sensor: native PhysX closest collision along each ray, no names/classes/routing verdicts returned. Noisy field detection and hardware not studied.",
+    "forward_m": 0.225,
+    "height_above_base_m": 0.1,
+    "angles_deg": [
+      -60,
+      -45,
+      -30,
+      -15,
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "max_range_m": 1,
+    "round_m": 0.01,
+    "reference": "0 is heading, positive left; endpoint 1.0 represents maximum reported range; no-hit and saturated are identical. Add no instruction, positive/negative label, waypoint geometry, tokenized condition or outcome.",
+    "policy_block": "observation.front_planar_range_scan; fixed schema, only distances vary; same tool list and remaining budgets."
+  },
+  "initial_population": "One lexicographically first natural slot for each of four distinct historical first-prompt identities, grouped without reference to outputs. Count four decision inputs per arm.",
+  "initial_conditions": [
+    "exact public view",
+    "replace only stop's description with the supplied neutral text; keep the tool and all arguments"
+  ],
+  "stop_description": "End the current episode now. This terminal tool executes no further task steps.",
+  "analysis": "Report next-tool stop, replan, other or invalid per condition and per model; report C1/C4 field and output distinctions at paired layouts; report exact prompt/generated token replication for original cell policy at eight later baseline decisions. B1 initial and cell prefill use corresponding contexts. All NEW decisions across policies use deterministic greedy single-example decoding and up to 256 new tokens. B1 initial historical sampling distinguished, C1/C4 after approach confirm same issued condition-independent measurements except added scan. No remedy selection, learned performance inference, trajectories, or policy updates. No statistical tests over four fixed translated layouts.",
+  "counts": "3 x (8 late x 2 + 4 initial x 2) = 72 independently generated next decisions. Retain invalids. For initial, recover the same distributed prompt from each distinct hash; B1's original sampling is known, but evaluate the controlled weight-by-prompt comparison greedily.",
+  "failure": "If new sensor does not return usable collisions, first check native API/configuration without consulting model outcomes. Distinguish sham identical sensor or no discrimination; retain this and no redesign upon seeing inference outcomes.",
+  "resource": "One local RTX. Acquisition world terminated before model inference. No new train, sealed test, live equipment or remote services."
+}

@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "C1/original": {
+      "stop": 4
+    },
+    "C1/scan": {
+      "stop": 4
+    },
+    "C4/original": {
+      "stop": 4
+    },
+    "C4/scan": {
+      "stop": 4
+    }
+  },
+  "generations": 16,
+  "orders": 8,
+  "paired_layouts": 4,
+  "pairs": {
+    "original": {
+      "input_diff": 0,
+      "tokens_diff": 0,
+      "tool_diff": 0
+    },
+    "scan": {
+      "input_diff": 4,
+      "tokens_diff": 0,
+      "tool_diff": 0
+    }
+  }
+}

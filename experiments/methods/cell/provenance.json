@@ -1,0 +1,27 @@
+{
+  "pilam/cell_rules.py": {
+    "definitions": [
+      "AMR",
+      "PART",
+      "ENTITIES",
+      "ref",
+      "sensed",
+      "choose"
+    ],
+    "original_sha256": "8a5e3efccbaa95ba6056aaefe79c2d273af88a3c4c81675459a7905afb2e1ce4"
+  },
+  "pilam/pick_place_rules.py": {
+    "definitions": [
+      "SPECS",
+      "profile_ref"
+    ],
+    "original_sha256": "3686b9c893f09630ffbf60a53eaae098ea1b152a3e9045c5db8b4f5f2eb1d47d"
+  },
+  "pilam/runtime.py": {
+    "definitions": [
+      "wire",
+      "sha"
+    ],
+    "original_sha256": "881fa14025b902e6edd84b2f6aa4969606430970ee40dc1ca66b4d3d9a39a5f7"
+  }
+}

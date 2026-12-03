@@ -1,0 +1,402 @@
+{
+  "expected": {
+    "env_name": "PickPlace_D0",
+    "env_args": {
+      "env_name": "PickPlace",
+      "robots": [
+        "Sawyer"
+      ],
+      "gripper_types": "default",
+      "has_renderer": false,
+      "has_offscreen_renderer": false,
+      "use_camera_obs": false,
+      "use_object_obs": true,
+      "control_freq": 20,
+      "horizon": 1000,
+      "ignore_done": true
+    },
+    "xml_hash": "sha1:8d63de52612f4d4a62f6ad94b4a895dbadf1151d",
+    "robosuite_version": "1.4.1",
+    "mujoco_version": "2.3.2",
+    "control_freq": 20,
+    "timestep": 0.002,
+    "frame_skip": 50
+  },
+  "actual": {
+    "env_name": "PickPlace_D0",
+    "env_args": {
+      "env_name": "PickPlace",
+      "robots": [
+        "Sawyer"
+      ],
+      "gripper_types": "default",
+      "has_renderer": false,
+      "has_offscreen_renderer": false,
+      "use_camera_obs": false,
+      "use_object_obs": true,
+      "control_freq": 20,
+      "horizon": 3000,
+      "ignore_done": true
+    },
+    "xml_hash": "sha1:77ffb19585236cbe9d31f68101ad2359a5b9ba1c",
+    "robosuite_version": "1.4.1",
+    "mujoco_version": "2.3.2",
+    "control_freq": 20,
+    "timestep": 0.002,
+    "frame_skip": 50
+  },
+  "base_comparison": {
+    "raw_hash": "77ffb19585236cbe9d31f68101ad2359a5b9ba1c",
+    "compared_to_d0": []
+  },
+  "normalized_runtime_xml_sha256": "583c902ab4a521904a3b70ef049649d2b0574b6bc46dbcdef3c071312271663f",
+  "per_source_demo_xml_differences": {
+    "demo_0": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_1": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_2": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_3": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_4": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_5": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_6": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_7": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_8": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ],
+    "demo_9": [
+      {
+        "tag": "site",
+        "name": "gripper0_ft_frame",
+        "field": "rgba",
+        "local": "1 0 0 1",
+        "released": "1 0 0 -1"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site",
+        "field": "rgba",
+        "local": "1 0 0 0.5",
+        "released": "1 0 0 -0.5"
+      },
+      {
+        "tag": "site",
+        "name": "gripper0_grip_site_cylinder",
+        "field": "rgba",
+        "local": "0 1 0 0.3",
+        "released": "0 1 0 -0.3"
+      }
+    ]
+  },
+  "restore_sentinels": [
+    {
+      "scene": "v5_train_backfill_collision_eef_object_D0_0020_032497a11965",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 2.220446049250313e-16,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_collision_empty_D0_0034_0546ef440380",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 2.220446049250313e-16,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_collision_holding_D0_0049_0854d026f940",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 2.220446049250313e-16,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_collision_self_D0_0063_0eee0f6e6ba0",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 0.0,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_drop_at_wrong_place_D0_0076_1731bbd2dc36",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 2.220446049250313e-16,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_drop_in_transit_D0_0089_14cae31ec2b0",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 2.220446049250313e-16,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_grasp_misalignment_D1_0023_032675eac56f",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 2.220446049250313e-16,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_grasp_wrong_pose_D1_0036_0778e308d67a",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 0.0,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_position_error_D1_0049_0985ebedc462",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 0.0,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_trajectory_regression_D0_0062_115ed3e61a4c",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 0.0,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_backfill_wrong_object_D0_0076_11981ba35c8d",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 0.0,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_collision_self_D0_006_5cea3880",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 0.0,
+      "finite_neutral_obs": true
+    },
+    {
+      "scene": "v5_train_wrong_object_D1_006_9746d077",
+      "dims": [
+        71
+      ],
+      "max_absolute_restore_error": 0.0,
+      "finite_neutral_obs": true
+    }
+  ],
+  "data_sha256": {
+    "SHA256SUMS": "2579bc603ea4d754987831c833d14a1f88dd0d109408d85a6eb70bc4952b1597",
+    "training_scenes.tar": "ddac00ac207f02d6360fb8990ad9c22cc182c0d8b8e88f196859803c80b61740",
+    "eval_data.tar": "0c2e732286d623a4f437b55996a78f3e3c0d6260d093c839d2524dd65d2182b0",
+    "eval_scene_ids.tsv": "58942027c1653d3826f83a3c2cd77c2fac4facd4c93a6906c81e2cfb9bc5fe4f",
+    "pick_place.hdf5": "18cb7d4e6947120e200b9ab27c041297f0056aaac20e43f1b79a49a3b3e4f723"
+  },
+  "benchmark_commit": "88f6fedab46dd130a617e058f8d0d05a42c2ea3d",
+  "seed_source_revision": "33016f8a62c02334f929f2913af8fdd2a8a129e1",
+  "raw_fingerprint_valid": false,
+  "local_model_conclusion": "Reference seed demonstration model cross-check only. The released injected-scene original serialized XML was not provided."
+}

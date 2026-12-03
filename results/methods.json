@@ -1,0 +1,19 @@
+{
+  "branch_input_pairs": 106,
+  "cell_actions": [
+    "navigate",
+    "replan"
+  ],
+  "clear_path_histogram": {
+    "0": 7,
+    "1": 5,
+    "2": 1,
+    "3": 0,
+    "4": 3,
+    "5": 0
+  },
+  "geometry_edge_checks": 96,
+  "sha256_members": 255,
+  "tabletop_stop_replacement": "pick_place(bread)",
+  "unique_edge_signatures": 8
+}

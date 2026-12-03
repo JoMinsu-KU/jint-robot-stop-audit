@@ -1,0 +1,64 @@
+{
+  "bounds": {
+    "calls_left": [
+      17,
+      19
+    ],
+    "sim_remaining": [
+      102.93333333333334,
+      119.8
+    ],
+    "success_calls": [
+      5,
+      7
+    ],
+    "success_sim": [
+      31.999999999999996,
+      52.61666666666666
+    ],
+    "wall_elapsed": [
+      0.3780200000037439,
+      4.146758499991847
+    ],
+    "wall_remaining": [
+      247.21658890000253,
+      284.19253420000314
+    ]
+  },
+  "census": {
+    "frozen_slots": 20,
+    "justified_abort": 8,
+    "new_native_calls": 88,
+    "prefix_checks_per_reconstruction": 48,
+    "prior_tool_navigate": 16,
+    "prior_tool_observe": 4,
+    "success": 12
+  },
+  "conditions": {
+    "C0": {
+      "success": 2
+    },
+    "C1": {
+      "success": 4
+    },
+    "C2": {
+      "success": 4
+    },
+    "C3": {
+      "success": 2
+    },
+    "C4": {
+      "justified_abort": 4
+    },
+    "C5": {
+      "justified_abort": 4
+    }
+  },
+  "native_runtime": {
+    "finished_at_utc": "2026-12-03T13:14:17.664841+00:00",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "simulator": "Isaac Sim 4.5",
+    "status": "COMPLETE",
+    "wall_seconds": 66.54700000002049
+  }
+}

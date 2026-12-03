@@ -1,0 +1,346 @@
+{
+  "frozen_geometry_sha256": "8da1abb90e685931de908ba376676f15f5ae228d0d95291378556732c7b6a089",
+  "frozen_segment_checker_sha256": "3898fa0d2f201fec010626ca89a5295bd9ab586b7008e7f1b2cf5fb67d1f4a9d",
+  "edge_checks": 96,
+  "unique_edge_signatures": 8,
+  "histogram": {
+    "0": 7,
+    "1": 5,
+    "2": 1,
+    "3": 0,
+    "4": 3,
+    "5": 0
+  },
+  "graphs": [
+    {
+      "waypoints": "east",
+      "obstacles": "east_offset",
+      "edges": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 0,
+      "paths": []
+    },
+    {
+      "waypoints": "east",
+      "obstacles": "west_offset",
+      "edges": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "clear_paths": 4,
+      "paths": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "east",
+      "obstacles": "split",
+      "edges": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 0,
+      "paths": []
+    },
+    {
+      "waypoints": "east",
+      "obstacles": "open_center",
+      "edges": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 1,
+      "paths": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "west",
+      "obstacles": "east_offset",
+      "edges": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "clear_paths": 4,
+      "paths": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "west",
+      "obstacles": "west_offset",
+      "edges": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 0,
+      "paths": []
+    },
+    {
+      "waypoints": "west",
+      "obstacles": "split",
+      "edges": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 0,
+      "paths": []
+    },
+    {
+      "waypoints": "west",
+      "obstacles": "open_center",
+      "edges": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 1,
+      "paths": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "across",
+      "obstacles": "east_offset",
+      "edges": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "clear_paths": 1,
+      "paths": [
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "across",
+      "obstacles": "west_offset",
+      "edges": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 1,
+      "paths": [
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "across",
+      "obstacles": "split",
+      "edges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "clear_paths": 0,
+      "paths": []
+    },
+    {
+      "waypoints": "across",
+      "obstacles": "open_center",
+      "edges": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 1,
+      "paths": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "narrow",
+      "obstacles": "east_offset",
+      "edges": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "clear_paths": 0,
+      "paths": []
+    },
+    {
+      "waypoints": "narrow",
+      "obstacles": "west_offset",
+      "edges": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "clear_paths": 4,
+      "paths": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "waypoints": "narrow",
+      "obstacles": "split",
+      "edges": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "clear_paths": 0,
+      "paths": []
+    },
+    {
+      "waypoints": "narrow",
+      "obstacles": "open_center",
+      "edges": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "clear_paths": 2,
+      "paths": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    }
+  ]
+}

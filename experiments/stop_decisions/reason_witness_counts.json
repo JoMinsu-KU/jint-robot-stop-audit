@@ -1,0 +1,30 @@
+[
+  {
+    "group": "named_unfinished",
+    "any_outside": true,
+    "rule_witness": 0,
+    "any_of_five": 0,
+    "n": 35
+  },
+  {
+    "group": "named_unfinished",
+    "any_outside": true,
+    "rule_witness": 1,
+    "any_of_five": 1,
+    "n": 1
+  },
+  {
+    "group": "reported_all_placed",
+    "any_outside": false,
+    "rule_witness": 0,
+    "any_of_five": 0,
+    "n": 5
+  },
+  {
+    "group": "reported_all_placed",
+    "any_outside": true,
+    "rule_witness": 0,
+    "any_of_five": 0,
+    "n": 13
+  }
+]

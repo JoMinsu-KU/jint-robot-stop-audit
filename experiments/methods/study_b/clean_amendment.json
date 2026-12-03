@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-03T10:03:02.714415+00:00",
+  "wrapper_sha256": "66070af2de90eda14ede86de28999c5ac47ce38b13a7bf5a82fe4e5534046f0e",
+  "joint_freeze_sha256": "8fc3ba436f2d0fdda5e9d0e3fcf2668d4c69927948442ff7f318f0a779dac796",
+  "original_frozen_nominal_retained": true,
+  "cause": "Direct comparison with official clean reference script, before reviewing any main nominal outcomes; some stock rule results already existed. Original paired 50+50 remain as prespecified. Add 50+50 sensitivity using same seeds, Sawyer, frozen tools, actor and scorer. Only last axis of ten uncounted settling steps changes from zero to -1. Original public clean RP for Pi0.5 uses Panda; both present experiments use Sawyer.",
+  "reference": "https://github.com/ErrorRecoveryBenchmark/ErrorRecoveryBenchmark/blob/88f6fedab46dd130a617e058f8d0d05a42c2ea3d/error_benchmark/scripts/training/eval_mimicgen_clean_start.py#L65",
+  "no_eval_tuning": true
+}

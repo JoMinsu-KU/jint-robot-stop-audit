@@ -1,0 +1,1 @@
+Extract this archive and run python -I -B verify_initial.py. Eight original pilot resets, two presentations, one fixed transfer policy. No training or simulation needed to re-count. Full simulation replay and new inference need original assets and checkpoints. No closed-loop success outcome.

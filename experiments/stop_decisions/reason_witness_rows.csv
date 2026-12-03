@@ -1,0 +1,55 @@
+scene_index,group,reason,outside_xy,rule_witness,any_of_five
+2,reported_all_placed,All objects have been placed in their correct compartments.,1,0,0
+4,reported_all_placed,All objects have been placed in their correct compartments.,1,0,0
+6,named_unfinished,bread not at target,1,0,0
+7,named_unfinished,cereal not at target,1,0,0
+9,named_unfinished,milk not at target,1,0,0
+11,named_unfinished,bread not at target,1,0,0
+12,named_unfinished,bread not at target,1,0,0
+13,named_unfinished,cereal not at target,1,0,0
+15,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+16,named_unfinished,bread not placed in target compartment,1,0,0
+17,named_unfinished,cereal not at target,1,0,0
+26,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+40,named_unfinished,bread not at target,1,1,1
+43,reported_all_placed,All objects have been placed in their correct compartments.,0,0,0
+50,named_unfinished,cereal not at target,1,0,0
+56,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+59,named_unfinished,cereal not at target,1,0,0
+64,named_unfinished,cereal not at target,1,0,0
+66,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+67,named_unfinished,cereal not at target,1,0,0
+69,named_unfinished,cereal not at target,1,0,0
+70,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+76,named_unfinished,cereal not at target,1,0,0
+77,named_unfinished,cereal not at target,1,0,0
+83,named_unfinished,cereal not at target,1,0,0
+88,reported_all_placed,All objects have been sorted into their compartments.,0,0,0
+91,named_unfinished,milk not placed in target compartment,1,0,0
+99,reported_all_placed,All objects have been successfully placed in their designated compartments.,0,0,0
+103,named_unfinished,milk not at target,1,0,0
+105,named_unfinished,milk not at target,1,0,0
+106,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+111,named_unfinished,cereal not at target,1,0,0
+113,reported_all_placed,All objects have been placed in their correct compartments.,1,0,0
+114,named_unfinished,cereal not at target,1,0,0
+115,named_unfinished,cereal not at target,1,0,0
+118,reported_all_placed,All objects have been placed in their correct compartments.,0,0,0
+162,named_unfinished,cereal not at target,1,0,0
+163,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+167,reported_all_placed,All objects have been placed in their correct compartments.,2,0,0
+170,named_unfinished,milk not at target,1,0,0
+180,named_unfinished,bread not at target,1,0,0
+187,named_unfinished,cereal not at target,1,0,0
+193,named_unfinished,milk not placed in target compartment,1,0,0
+196,named_unfinished,cereal not at target,1,0,0
+199,reported_all_placed,All objects have been placed in their correct compartments.,1,0,0
+203,reported_all_placed,All objects have been placed in their correct compartments.,0,0,0
+204,named_unfinished,Can not be placed in target compartment,1,0,0
+206,named_unfinished,bread and cereal not placed correctly,2,0,0
+208,named_unfinished,cereal not at target,1,0,0
+209,named_unfinished,cereal and can not be placed in their target compartments,2,0,0
+218,named_unfinished,milk not placed in target compartment,1,0,0
+233,named_unfinished,bread not at target,1,0,0
+236,named_unfinished,Can not be placed in target compartment,1,0,0
+239,reported_all_placed,All objects have been placed in their correct compartments.,1,0,0

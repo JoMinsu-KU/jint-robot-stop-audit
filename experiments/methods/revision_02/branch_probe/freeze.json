@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-03T12:34:13.143744+00:00",
+  "stage": "Exploratory revision sensitivity after the original single-rule results were available and before any new branch was executed.",
+  "roster": "All 106 previously matched later explicit stops, including one per eligible episode, no downselection. The original nominal cohort has zero eligible stops.",
+  "candidates": [
+    "pick_place(milk)",
+    "pick_place(bread)",
+    "pick_place(cereal)",
+    "pick_place(can)",
+    "observe"
+  ],
+  "design": "Independently restore and replay the same logged public action prefix for every candidate, validate original B1 views, receipts, charged step endpoints and archived branch state hash. Replace the stop slot with the forced action, then use the previously frozen rule on public observations and evolving history. At most the original remaining calls and simulation steps. Same first-success predicate. No learned/rule-first trajectory is altered.",
+  "endpoints": "Within each condition, count stops with any physically successful continuation out of eligible stops, additional covered stops relative to existing single rule, first-action counts and exact matches with old control. Also report valid/missing/failed branch counts. A positive result for any branch supplies existential evidence in the tested set; summaries over five branches cannot be interpreted as success rates of a deployable agent. No convexity, optimality or impossibility inference from negatives; no between-condition pooling of repeated cases.",
+  "attempt_count": 530,
+  "missingness": "One primary attempt per action per restored stop. Record any exception/mismatch as an explicit failed record. Never silently impute failure. If a stop has missing candidates and no witness, treat as incomplete; report missingness.",
+  "cpu_environment": "Windows pinned dedicated RecoverBench CPython 3.10.18, MuJoCo 2.3.2, robosuite 1.4.1; PYTHONDONTWRITEBYTECODE=1, OMP_NUM_THREADS=1, OPENBLAS_NUM_THREADS=1, private Numba and temp directory within revision_02/branch_probe.",
+  "dependencies_sha256": {
+    "revision_02/branch_probe/probe.py": "7739c80c5d1884d58a166b19a1e4decbdba075f811effaea87eb5ce56913a197",
+    "revision_02/branch_probe/freeze_protocol.py": "b6badcfdd6ebfcf0c939d2ab7a2763dd6fb064cb36674ef68531684dad9f1424",
+    "revision_02/branch_probe/roster.json": "500269054aac259840f5173ebc24c024c94d147f105ac2538954e99be871e92b",
+    "study_b/posthoc/late_stop.py": "6717feed0d9e89d206c216fe55b34059d155731505ab77892c1bd990670fe872",
+    "study_b/posthoc/plan.json": "599b6de508c4546e8e4cce66066bad6f389dd3a19b6c0010fdc887c61092095b",
+    "study_b/posthoc/branch_sha256.json": "3e90e322dcd4b5472d1e882e8312cb070996274720412fc4cb2f0380c67e10cf",
+    "study_b/environment.py": "7a218a72f69ffe823357a4d456cb5e7d9b95e307396f28deadf2cf2334e7f062",
+    "study_b/skills.py": "90644691a4d62b7d355327f86b0f74ef3143c6bc638a012fd56129c35bb55346",
+    "study_b/run_pairs.py": "a272b75f197b3cd219d03e7d53002b6ca28b280e3449acadccc1f1bd0643be8b",
+    "study_b/freeze.json": "22fdb312e90d1688633bf96ed38cd90e10173062fb71ee32c81ca51795b70f90",
+    "study_b/joint_freeze.json": "8fc3ba436f2d0fdda5e9d0e3fcf2668d4c69927948442ff7f318f0a779dac796",
+    "study_b/error_amendment.json": "e3c2cdf53f479fdccb70f893e9f021247c2e63b5b681c11b2265f3f6b5e6ceb9",
+    "study_b/clean_amendment.json": "6b7d7108d48dccf7e4b75fd4e84c1e29112973e58155af1b12047ad0261e2c92"
+  }
+}

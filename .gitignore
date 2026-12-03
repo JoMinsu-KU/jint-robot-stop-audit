@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/local-runs/
+*.safetensors
+*.ckpt
+*.pt
+*.usd
+*.usda
+*.usdc
+*.zip

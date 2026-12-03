@@ -1,0 +1,25 @@
+{
+  "freeze_utc": "2026-12-03T09:57:57.810689+00:00",
+  "policy_arm_owner": "parallel B1 agent; see ../policy_b/freeze.json",
+  "files": {
+    "environment.py": "7a218a72f69ffe823357a4d456cb5e7d9b95e307396f28deadf2cf2334e7f062",
+    "skills.py": "90644691a4d62b7d355327f86b0f74ef3143c6bc638a012fd56129c35bb55346",
+    "run_pairs.py": "a272b75f197b3cd219d03e7d53002b6ca28b280e3449acadccc1f1bd0643be8b",
+    "qualify.py": "075c163c9e1ac6c589a11b026f3b3013cdbd8fc2c2d2b98baadbcd0a3e6c695c",
+    "qualification.json": "a64f1e00fd4e0f91e5402e23c5cf0adf4af5ae53df42f0e27f5bbf795f24f24d"
+  },
+  "published_data": {
+    "SHA256SUMS": "2579bc603ea4d754987831c833d14a1f88dd0d109408d85a6eb70bc4952b1597",
+    "training_scenes.tar": "ddac00ac207f02d6360fb8990ad9c22cc182c0d8b8e88f196859803c80b61740",
+    "eval_data.tar": "0c2e732286d623a4f437b55996a78f3e3c0d6260d093c839d2524dd65d2182b0",
+    "eval_scene_ids.tsv": "58942027c1653d3826f83a3c2cd77c2fac4facd4c93a6906c81e2cfb9bc5fe4f",
+    "pick_place.hdf5": "18cb7d4e6947120e200b9ab27c041297f0056aaac20e43f1b79a49a3b3e4f723"
+  },
+  "commit": "88f6fedab46dd130a617e058f8d0d05a42c2ea3d",
+  "all_main_results_uninspected_at_freeze": true,
+  "split": "240 sorted public error filenames from checksummed specific pick_place archive + 50 fixed clean seeds 700000..700049, paired; seed=710000+zero-based index for each error. Development seeds distinct.",
+  "design": "One evaluation per arm per scene. Recovery physical positive on first policy-controlled step satisfying official success; initial goal status is diagnostic. For clean use 10 settling steps. Error reset has 1 neutral. 500-step / 12-call upper bounds. One macro per selected object. Both arms share observations, skills, limits. Unrecognized generations consume one neutral environment step.",
+  "primary": "A/W = count first explicit B1 stops among rule-completed, initially goal-unmet, valid matched error pairs / W. Report test coverage and all 290 per arm. No effective claims on scenes outside this paired finite set.",
+  "raw_xml_deviation": "Raw hash is absolute-path dependent; local 77ff... differs from authors expected 8d63.... Never pool as official replication. Public seed-source XML differs in host paths and only three visualization alpha attributes after path normalization. All other parsed XML attributes, node tags and order match for all ten seed demos.",
+  "dev3_sanity": "rule completed 1/8 clean and 3/8 training errors. Before main Qwen dev smoke on earlier shared skills passed; bench sensor and tool schema unchanged."
+}

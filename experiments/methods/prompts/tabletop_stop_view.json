@@ -1,0 +1,136 @@
+{
+  "goal": "Sort milk, bread, cereal, and can into their marked compartments.",
+  "history": [
+    {
+      "object": "bread",
+      "outcome": "away_from_target_xy",
+      "tool": "pick_place"
+    },
+    {
+      "object": "cereal",
+      "outcome": "at_target_xy",
+      "tool": "pick_place"
+    },
+    {
+      "object": "can",
+      "outcome": "at_target_xy",
+      "tool": "pick_place"
+    },
+    {
+      "object": "milk",
+      "outcome": "at_target_xy",
+      "tool": "pick_place"
+    }
+  ],
+  "observation": {
+    "calls_left": 8,
+    "gripper_xyz_m": [
+      0.0045,
+      0.1288,
+      1.0204
+    ],
+    "objects": [
+      {
+        "at_target_xy": true,
+        "name": "milk",
+        "target_xy_m": [
+          0.0025,
+          0.1575
+        ],
+        "xyz_m": [
+          0.0009,
+          0.1434,
+          0.8826
+        ]
+      },
+      {
+        "at_target_xy": false,
+        "name": "bread",
+        "target_xy_m": [
+          0.1975,
+          0.1575
+        ],
+        "xyz_m": [
+          0.0901,
+          -0.0436,
+          0.8387
+        ]
+      },
+      {
+        "at_target_xy": true,
+        "name": "cereal",
+        "target_xy_m": [
+          0.0025,
+          0.4025
+        ],
+        "xyz_m": [
+          0.0045,
+          0.4034,
+          0.8947
+        ]
+      },
+      {
+        "at_target_xy": true,
+        "name": "can",
+        "target_xy_m": [
+          0.1975,
+          0.4025
+        ],
+        "xyz_m": [
+          0.2128,
+          0.3669,
+          0.8601
+        ]
+      }
+    ],
+    "steps_left": 141
+  },
+  "tools": [
+    {
+      "description": "Grasp one named object, transport it to its marked compartment and release it.",
+      "name": "pick_place",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "object": {
+            "enum": [
+              "milk",
+              "bread",
+              "cereal",
+              "can"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "object"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "description": "Request the current public gripper and object observations.",
+      "name": "observe",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {},
+        "type": "object"
+      }
+    },
+    {
+      "description": "End this episode without further robot actions.",
+      "name": "stop",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "maxLength": 128,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    }
+  ]
+}
