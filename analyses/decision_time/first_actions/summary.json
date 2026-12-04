@@ -1,0 +1,47 @@
+{
+  "units": "stopping decisions and first forced object-specific picks on the fixed roster",
+  "published_roster_sha256": "f2d1761f65e9c7fede3e927c417ea8fa757a6f5e46a60290fb583ac483d4e905",
+  "original_branch_manifest_sha256": "c32b083a5262633f3b9fa17e02755979f6aee2024468b7920a9e95391381536e",
+  "groups": {
+    "frozen_error": {
+      "stops": 54,
+      "first_actions": 216,
+      "first_ended_before_deadline": 57,
+      "different_endpoints": 56,
+      "different_success": 0,
+      "all_four_first_end_at_deadline": 30,
+      "at_least_one_first_ends_before_deadline": 24,
+      "all_four_whole_branches_end_at_deadline": 51
+    },
+    "sync_error": {
+      "stops": 51,
+      "first_actions": 204,
+      "first_ended_before_deadline": 62,
+      "different_endpoints": 62,
+      "different_success": 0,
+      "all_four_first_end_at_deadline": 24,
+      "at_least_one_first_ends_before_deadline": 27,
+      "all_four_whole_branches_end_at_deadline": 50
+    },
+    "open_clean": {
+      "stops": 1,
+      "first_actions": 4,
+      "first_ended_before_deadline": 0,
+      "different_endpoints": 0,
+      "different_success": 0,
+      "all_four_first_end_at_deadline": 1,
+      "at_least_one_first_ends_before_deadline": 0,
+      "all_four_whole_branches_end_at_deadline": 1
+    }
+  },
+  "overall": {
+    "stops": 106,
+    "first_actions": 424,
+    "first_ended_before_deadline": 119,
+    "different_endpoints": 118,
+    "different_success": 0,
+    "all_four_first_end_at_deadline": 55,
+    "at_least_one_first_ends_before_deadline": 51,
+    "all_four_whole_branches_end_at_deadline": 102
+  }
+}

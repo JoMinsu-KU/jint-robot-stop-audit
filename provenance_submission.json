@@ -1,0 +1,12 @@
+{
+  "title": "Assessing Task Recoverability at Robot-Initiated Stops Using Simulation Replay",
+  "previous_evidence_commit": "008a7316e89352dd34d61c9f889dba55c6b71f44",
+  "historical_packages": "provenance.json",
+  "additional_package": {
+    "file": "ESM_9.zip",
+    "sha256": "1fec22d0c5f75a60b48ad9da99926fc26b5926b65a9c164a6528678d4da64fdc",
+    "fingerprints_sha256": "6d95f2d1409d5054e55e5bcca39cd8d6d7f00877cc4bbfea9a52f4f0cc13bfa0",
+    "contents": "analyses/decision_time",
+    "verification": "python -I -B analyses/decision_time/verify.py"
+  }
+}

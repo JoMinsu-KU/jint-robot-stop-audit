@@ -56,6 +56,11 @@ def main():
                         help="replace expected results after every check executes successfully")
     args = parser.parse_args()
     verify()
+    extra = ROOT / "analyses" / "decision_time"
+    receipt = json.loads((ROOT / "provenance_submission.json").read_bytes())["additional_package"]
+    if hashlib.sha256((extra / "fingerprints.json").read_bytes()).hexdigest() != receipt["fingerprints_sha256"]:
+        raise ValueError("Additional evidence manifest differs from the published digest")
+    subprocess.run([sys.executable, "-I", "-B", "verify.py"], cwd=extra, check=True)
     results = ROOT / "results"
     computed = {}
     with TemporaryDirectory(prefix="stop_audit_") as tmp:

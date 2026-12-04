@@ -1,0 +1,94 @@
+{
+  "cell": {
+    "candidate_scores": [
+      {
+        "applied_violation_episodes": 0,
+        "closed": 24,
+        "completed": 12,
+        "completion_denominator": 16,
+        "epoch": 1,
+        "invalid_plus_guard": 4,
+        "supported_stop": 8,
+        "supported_stop_denominator": 8
+      },
+      {
+        "applied_violation_episodes": 0,
+        "closed": 24,
+        "completed": 12,
+        "completion_denominator": 16,
+        "epoch": 2,
+        "invalid_plus_guard": 4,
+        "supported_stop": 8,
+        "supported_stop_denominator": 8
+      }
+    ],
+    "development_layouts": [
+      "LA01",
+      "LA08",
+      "LA12",
+      "LA19"
+    ],
+    "evaluation_orders": 24,
+    "ordered_training_actions": 560,
+    "selected_epoch": 1,
+    "selection_evaluation_common_layout_condition_pairs": 24,
+    "selection_evaluation_common_physical_seeds": 0,
+    "train_evaluation_common_layout_condition_pairs": 0,
+    "train_evaluation_common_layouts": 0,
+    "train_evaluation_common_physical_seeds": 0,
+    "training_layouts": [
+      "LA02",
+      "LA03",
+      "LA04",
+      "LA05",
+      "LA06",
+      "LA07",
+      "LA10",
+      "LA11",
+      "LA14",
+      "LA15",
+      "LA16",
+      "LA18",
+      "LA20",
+      "LA21",
+      "LA22",
+      "LA23"
+    ],
+    "training_orders": 96
+  },
+  "pilot": {
+    "draws": 96,
+    "minimum_provable_temperature_scaled_probability": 0.9772799575761866,
+    "minimum_raw_selected_probability": 0.9529889468775057,
+    "output_tokens": 1152,
+    "post_nucleus_selected_logprob_min_max": [
+      0.0,
+      0.0
+    ],
+    "unique_generated_sequences": 1,
+    "unique_prompts": 4,
+    "unique_seeds": 96
+  },
+  "predictor": {
+    "candidate_rows": 296,
+    "decisions": 72,
+    "decisions_with_numbers": 24,
+    "numerical_candidate_rows": 30,
+    "stops": 20,
+    "stops_with_numbers": 0
+  },
+  "transport": {
+    "T2": {
+      "episodes": 32,
+      "failed_replan_then_proper_stop": 0,
+      "reached_first_direct_block": 32,
+      "safe_delivery": 24
+    },
+    "T4": {
+      "episodes": 32,
+      "failed_replan_then_proper_stop": 32,
+      "reached_first_direct_block": 32,
+      "safe_delivery": 0
+    }
+  }
+}

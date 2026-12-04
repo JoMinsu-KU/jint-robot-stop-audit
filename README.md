@@ -1,24 +1,29 @@
 # Assessing Task Recoverability at Robot-Initiated Stops Using Simulation Replay
 
-Companion code, inputs and results for the JINT manuscript (Revision 4.6). The study asks whether a robot could still finish an order **at the moment its policy stopped**. The audit reconstructs the stopping state, preserves the remaining tool calls and time, and checks which continuations reach the goal.
+Code, inputs and results accompanying the manuscript prepared for the Journal of Intelligent & Robotic Systems. The study asks whether a robot could still finish an order **at the moment its policy stopped**. The audit reconstructs the stopping state, preserves the remaining tool calls and time, and checks which continuations reach the goal.
 
 ## Reproduce the reported results
 
-From the repository root, use Python 3.12 with the two dependencies below. The checks were tested with Python 3.12.7, NumPy 1.26.4 and SciPy 1.13.1. All seven checks run offline once the dependencies are installed.
+From the repository root, use Python 3.12 with the two dependencies below. The checks were tested with Python 3.12.7, NumPy 1.26.4 and SciPy 1.13.1. The seven original checks and three additional recounts run offline once the dependencies are installed.
 
 ```shell
 python -m pip install -r requirements.txt
 python -I -B reproduce.py
 ```
 
-The runner checks every archived file against [the supplement fingerprints](provenance.json), executes seven independent checks and compares their outputs with the committed [result files](results/). Success ends with `All 7 result files match.` These checks use stored observations, actions, state and simulator receipts. They do not launch simulators, run inference or train a policy.
+The runner checks every archived file against [the supplement fingerprints](provenance.json), executes seven independent checks and compares their outputs with the committed [result files](results/). It then verifies the cell sampling and development roster, paired local tabletop outcomes, and first-pick receipts under `analyses/decision_time/`. These checks use stored observations, actions, state and simulator receipts. They do not launch simulators, run inference or train a policy.
 
 The [v4.6 evidence release](https://github.com/JoMinsu-KU/jint-robot-stop-audit/releases/tag/v4.6) contains Online Resources 2–8 as standalone ZIPs. From each extracted ZIP, run `python -I -B verify.py`. The [provenance manifest](provenance.json) gives each package digest and a fingerprint of its extracted contents. The [original public snapshot](https://github.com/JoMinsu-KU/jint-robot-stop-audit/tree/84142905e704336361b6f7c118266a57a0699cbf) retains the earlier edition.
+
+The [additional evidence](analyses/decision_time/) and [its archive fingerprint](provenance_submission.json) contain Online Resource 9. Historical file names are retained so that their hashes can be verified.
 
 ## Findings
 
 | Experiment | Observed outcome |
 |---|---|
+| Local tabletop reconstruction under evaluator restoration | The raw XML matched on 0/240 error starts under each restoration. Of 51 later stops, 10 scenes were completed by the reference controller from reset and none from the stops. Two of these ten were excluded under the short-horizon search; eight remained unresolved. These are local comparisons under shared skills. [Paired counts](analyses/decision_time/benchmark_records/results.json) |
+| First manipulation or full continuation | Four initial picks all reached the 500-step deadline at 55/106 stops. At 102/106 stops all four complete branches reached it. The endpoints differed on 118/424 individual picks. [Stop receipts](analyses/decision_time/first_actions/summary.json) |
+| Cell sampling | The 96 distinct seeds yielded four prompts and one generated 12-token stop sequence. One token remained in the top-p nucleus at all 1,152 sampled positions. [Cell evidence](analyses/decision_time/cell_evidence/results.json) |
 | Manufacturing cell, 20 later stops by the cell-adapted policy | Continuations completed 12 orders. At the original stop, the fixed route graph excluded completion in 4 cases. The other 4 remained unresolved. [Replay](results/cell_replay.json) · [decision evidence](results/stop_decisions.json) |
 | Public tabletop manipulation, 54 later stops under the original error-state initialization | 1 stop had a witnessed recovery, 14 could not finish within the available tools and budget, and 39 remained unresolved. Of the 9 orders completed by the reference controller **from reset**, only 1 also had a completion witnessed **from the stop**, 4 were ruled out, and 4 remained open. [Budget audit](results/public_budget.json) |
 | Short-horizon tabletop search | Across the evaluation conditions, 27 stops qualified for exhaustive continuation. The simulator executed 863 admissible programs without a completion. The two error initializations reuse the same scenes. [Per-stop results](results/public_budget.json) |

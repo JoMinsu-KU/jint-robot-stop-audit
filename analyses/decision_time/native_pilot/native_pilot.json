@@ -1,0 +1,172 @@
+{
+  "purpose": "Three selected engineering checks on the preserved simulator, including a known witness, a short-horizon regression and an example above the minimum pick duration. No 106-stop population result.",
+  "input_protocol_sha256": "b15b8706b690de4d809dac43d3790edfa3cf09b9d8dfc965c5199fbe4a4ef293",
+  "summary": {
+    "completed": 3,
+    "by_cohort": {
+      "frozen_error": {
+        "W": 1
+      },
+      "sync_error": {
+        "I": 1
+      },
+      "open_clean": {
+        "I": 1
+      }
+    },
+    "visited": 82,
+    "historical_short_matches": 33,
+    "immediate_matches": 12,
+    "complete_acceptance": false,
+    "failed_checks": []
+  },
+  "cases": [
+    {
+      "cohort": "frozen_error",
+      "index": 40,
+      "label": "W",
+      "visited": 2,
+      "pending": 8,
+      "invalid": 0,
+      "cutoff": false,
+      "early_return": true,
+      "witness": [
+        "bread"
+      ],
+      "reset_success": true,
+      "release_passed": true,
+      "all_first_deadline": false,
+      "first_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "short_cases_matched": 0,
+      "short_match": true,
+      "bread_regression": true,
+      "prior_witness": true,
+      "all_checks": true
+    },
+    {
+      "cohort": "open_clean",
+      "index": 27,
+      "label": "I",
+      "visited": 40,
+      "pending": 0,
+      "invalid": 0,
+      "cutoff": false,
+      "early_return": false,
+      "witness": null,
+      "reset_success": false,
+      "release_passed": false,
+      "all_first_deadline": true,
+      "first_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "short_cases_matched": 33,
+      "short_match": true,
+      "bread_regression": null,
+      "prior_witness": false,
+      "all_checks": true
+    },
+    {
+      "cohort": "sync_error",
+      "index": 115,
+      "label": "I",
+      "visited": 40,
+      "pending": 0,
+      "invalid": 0,
+      "cutoff": false,
+      "early_return": false,
+      "witness": null,
+      "reset_success": false,
+      "release_passed": false,
+      "all_first_deadline": true,
+      "first_matches": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "short_cases_matched": 0,
+      "short_match": true,
+      "bread_regression": null,
+      "prior_witness": false,
+      "all_checks": true
+    }
+  ],
+  "valid_unique_paths": 85,
+  "valid_path_wall_s_individual_median_mixed_load": 4.784426400001394,
+  "benchmark_1000_steps": {
+    "steps": 1000,
+    "wall_s_inc_two_resets": 9.499727499991423,
+    "steps_per_s": 105.26617737202493
+  },
+  "infra_attempts": [
+    {
+      "cohort": "open_clean",
+      "index": 27,
+      "program": [
+        "milk"
+      ],
+      "failed_attempt": {
+        "status": "invalid",
+        "error": "error return without exception set",
+        "exception": "SystemError",
+        "program": [
+          "milk"
+        ],
+        "elapsed_s": 2.6416695999796502
+      },
+      "disposition": "Exact same program and frozen code rerun in a fresh single worker, with all archived scientific fields agreeing. Cause of first runtime SystemError unknown. The failed attempt remains preserved."
+    }
+  ],
+  "native_commands": [
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "continuation_search.py",
+      "run",
+      "--study",
+      "STUDY",
+      "--public-budget",
+      "PUBLIC_BUDGET",
+      "--work",
+      "OUTPUT",
+      "--workers",
+      "3",
+      "--case",
+      "frozen_error_0040",
+      "--case",
+      "open_clean_0027",
+      "--case",
+      "sync_error_0115"
+    ],
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "continuation_search.py",
+      "run",
+      "--study",
+      "STUDY",
+      "--public-budget",
+      "PUBLIC_BUDGET",
+      "--work",
+      "OUTPUT",
+      "--workers",
+      "1",
+      "--case",
+      "open_clean_0027"
+    ]
+  ],
+  "runtime": "Windows native Python 3.10.18 in the historical RecoverBench virtual environment; CPU Sawyer loop. Optional robosuite_task_zoo was unavailable; this task is implemented by the pinned MimicGen installation.",
+  "release_note": "No complete-cohort publication gate has passed. The externally frozen 863-program evidence and canonical labels are not updated by this selected check."
+}
