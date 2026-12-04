@@ -1,6 +1,29 @@
+Assessing Task Recoverability at Robot-Initiated Stops Using Simulation Replay
+Journal of Intelligent & Robotic Systems | Online Resource 4
+Corresponding author: Namhyun Yoo, Kyungnam University (hyun43@kyungnam.ac.kr)
+
+Release name: ESM_4.zip. Historical source: JINT_Methods_Code.zip.
+Offline check: extract this ZIP to its own directory, open a terminal there and run
+
+    python -I -B verify.py
+
+Direct equivalent: python -I -B smoke.py
+Requires Python 3.10+ with NumPy and SciPy installed.
+EDITION.json identifies the historical ZIP and the exact delivery edits. Archived evidence retains its original bytes.
+
+Reading the historical field and directory names
+  natural: sampled, unprescribed decisions of the transferred policy (B1) in the manufacturing development cohort.
+  forced: prescribed-action controls, analyzed separately from spontaneous choices.
+  cell_pinn: cell-adapted policy operating with predictor-augmented public inputs.
+  frozen_error / sync_error: the original tabletop error reset / the same scene with controller caches refreshed.
+  frozen_clean / open_clean: the original nominal reset / its open-gripper settling variant.
+  warrant: local permission to stop under the recorded contract; recoverability is adjudicated from continuations.
+
+Resource-specific instructions
+
 # Methods accompanying the decision-time recovery audit
 
-This package contains both fixed reference selectors, their actual public inputs, the public tabletop execution pipeline and its recorded environment versions. The accompanying evidence ZIP in the supplementary PDF reproduces the manuscript tables with the Python standard library. The separate cell physics evidence ZIP reproduces the completed cell trajectories' outcome checks from recorded poses and contacts. This methods archive complements those records.
+This package contains both fixed reference selectors, their actual public inputs, the public tabletop execution pipeline and its recorded environment versions. Online Resource 2 reproduces the manuscript tables with the Python standard library. Online Resource 7 reproduces the completed cell trajectories' outcome checks from recorded poses and contacts. This methods archive complements those records.
 
 ## Inspecting the supplied inputs and selectors
 
@@ -8,7 +31,7 @@ This package contains both fixed reference selectors, their actual public inputs
 * `cell/selector.py` contains the manufacturing selector and its actual helpers extracted verbatim from the recorded module versions. `cell/provenance.json` identifies the source modules, original digests and extracted definitions. `study_b/skills.py` contains the full public tabletop selector and the shared physical macro. Both controllers can be run directly on their respective recorded views.
 * `geometry/` contains the 16-configuration design, two independent segment tests and the expected 96 pairwise edge checks. `revision_02/branch_probe/roster.json` links the original, public-task policy prefix and earlier intervention for all 106 later stops, including the case with two successful first actions.
 
-Run `python -B smoke.py` in an extracted copy with NumPy and SciPy installed. The check rehashes the files, verifies both historical freezes, executes both selectors, re-renders the public projection and reruns the geometry experiment in a fresh temporary directory. It requires no network, GPU, model weights or simulator. `MANIFEST.json` lists the SHA-256 of each payload.
+Run `python -I -B smoke.py` in an extracted copy with NumPy and SciPy installed. The check rehashes the files, verifies both historical freezes, executes both selectors, re-renders the public projection and reruns the geometry experiment in a fresh temporary directory. It requires no network, GPU, model weights or simulator. `MANIFEST.json` lists the SHA-256 of each payload.
 
 ## Re-running physics on the released tabletop data
 

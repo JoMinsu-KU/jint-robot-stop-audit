@@ -1,0 +1,22 @@
+{
+  "online_resource": 6,
+  "source_archive": "JINT_Initial_Sensor_Records.zip",
+  "source_sha256": "ccefd93b9e8be83cb39b4e6214d98f579a8f28d461aa58778148b41b6f68b15f",
+  "description": "Journal delivery metadata and isolated-mode entry points. Original experiment data, freeze records and outcome values are byte-preserved.",
+  "changed_members": {
+    "README.txt": {
+      "source_sha256": "9e8fe8489b3caec140bbd181d756ef73686618613d7386dafbe2e1817b081726",
+      "delivery_sha256": "a6d420dc8babc566cb3f110b6e647158a07d9431811d1a864d91931e91bf18f5"
+    },
+    "sha256.json": {
+      "source_sha256": "c57ff2806bc7508ad3f11600f9035c60c6dabd8ecd0ada2e69cc9ab70c4cb0a4",
+      "delivery_sha256": "ac9bdc487f38fd508b9ae49cb12a073230c3da8cb40becd320f14871660795e0"
+    }
+  },
+  "added_analysis_members": {},
+  "added_launcher": {
+    "path": "verify.py",
+    "sha256": "6148feb07ce22a977ca3369cf19ea7d7b4e57a73d6cdf4b05b07401af3f2c1f1"
+  },
+  "unchanged_member_count": 4
+}

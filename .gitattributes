@@ -1,2 +1,5 @@
 * text=auto eol=lf
 /experiments/** -text
+# Preserve the byte identity of the scan script distributed in Online Resource 5.
+/experiments/decision_probes/scan_route_control.py whitespace=trailing-space,space-before-tab,cr-at-eol
+/analyses/scan_route_control.py -text whitespace=trailing-space,space-before-tab,cr-at-eol

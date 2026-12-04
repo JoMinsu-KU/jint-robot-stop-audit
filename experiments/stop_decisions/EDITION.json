@@ -1,0 +1,22 @@
+{
+  "online_resource": 2,
+  "source_archive": "JINT_Review_Evidence.zip",
+  "source_sha256": "8a501cb310a3a6d2118e4441e3e0f059c328341e6044ab3da83e5b53998fcb81",
+  "description": "Journal delivery metadata and isolated-mode entry points. Original experiment data, freeze records and outcome values are byte-preserved.",
+  "changed_members": {
+    "README.md": {
+      "source_sha256": "4251f5d64488328bca29816838d37a5e8bb11a17e33680b07d51b91bba47825f",
+      "delivery_sha256": "4e764510054906a0dd59594b7070b673765419d4f26467d01850ec05a2fb0798"
+    },
+    "SHA256SUMS.txt": {
+      "source_sha256": "bcb4285099b664c4abb148070da46ff13a73894a7def1a4fc27e59ba3e846361",
+      "delivery_sha256": "4af458b47fd06bd6ab597168b27192b4a52f183233771f3504b38d60f2aac6f3"
+    }
+  },
+  "added_analysis_members": {},
+  "added_launcher": {
+    "path": "verify.py",
+    "sha256": "cdd5259381a12d3caa8da898746a77c06923d84d256e465668d99ba0e0b2dea7"
+  },
+  "unchanged_member_count": 5
+}

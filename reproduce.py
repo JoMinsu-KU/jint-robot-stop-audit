@@ -8,10 +8,9 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-from verify_payloads import verify
-
-
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+from verify_payloads import verify
 CHECKS = {
     "methods": "smoke.py",
     "stop_decisions": "review_replay.py",
@@ -25,11 +24,7 @@ CHECKS = {
 
 def recount(name, script, scratch):
     folder = ROOT / "experiments" / name
-    # These two checks import from the local working tree. The others support
-    # isolated mode. In both modes the child ignores PYTHONOPTIMIZE so the
-    # frozen validators' assertions remain active.
-    mode = "-E" if name in ("methods", "cell_replay") else "-I"
-    command = [sys.executable, mode, "-B", "-X", "utf8", script]
+    command = [sys.executable, "-I", "-B", "-X", "utf8", script]
     detailed_budget = scratch / "public_budget.json"
     if name == "public_budget":
         command.extend(["--output", str(detailed_budget)])

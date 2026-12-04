@@ -1,1 +1,7 @@
-{"README.txt":"9e8fe8489b3caec140bbd181d756ef73686618613d7386dafbe2e1817b081726","amendment.json":"ae6fd4305c9d063ff97e0c23fb8b5598dd0f7ea3593f15fb9605e8a13bcd83f7","observe_scan.py":"0dbdf9513411071d1513bb42455a02604f8af018a5b3b65f57ee5b0bfa3cd23b","reset_decisions.json":"9ed8f062eadee98dea9c0e34ec4ecd328a45021dc2f8829a6c02556ee1a84976","verify_initial.py":"0dc5f1cbc3f1aaab46063b3332a703b628cad1ccb832d3a465ab50c705190d17"}
+{
+  "README.txt": "a6d420dc8babc566cb3f110b6e647158a07d9431811d1a864d91931e91bf18f5",
+  "amendment.json": "ae6fd4305c9d063ff97e0c23fb8b5598dd0f7ea3593f15fb9605e8a13bcd83f7",
+  "observe_scan.py": "0dbdf9513411071d1513bb42455a02604f8af018a5b3b65f57ee5b0bfa3cd23b",
+  "reset_decisions.json": "9ed8f062eadee98dea9c0e34ec4ecd328a45021dc2f8829a6c02556ee1a84976",
+  "verify_initial.py": "0dc5f1cbc3f1aaab46063b3332a703b628cad1ccb832d3a465ab50c705190d17"
+}

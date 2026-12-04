@@ -1,6 +1,6 @@
-# Can the Robot Still Finish?
+# Assessing Task Recoverability at Robot-Initiated Stops Using Simulation Replay
 
-Experiment code, inputs and results for *Can the Robot Still Finish? Auditing Recovery at the Decision to Stop* (JINT manuscript, Revision 4.1). The study asks whether a robot could still finish an order **at the moment its policy stopped**. The audit reconstructs the stopping state, preserves the remaining tool calls and time, and checks which continuations reach the goal.
+Companion code, inputs and results for the JINT manuscript (Revision 4.6). The study asks whether a robot could still finish an order **at the moment its policy stopped**. The audit reconstructs the stopping state, preserves the remaining tool calls and time, and checks which continuations reach the goal.
 
 ## Reproduce the reported results
 
@@ -8,40 +8,50 @@ From the repository root, use Python 3.12 with the two dependencies below. The c
 
 ```shell
 python -m pip install -r requirements.txt
-python -B reproduce.py
+python -I -B reproduce.py
 ```
 
 The runner checks every archived file against [the supplement fingerprints](provenance.json), executes seven independent checks and compares their outputs with the committed [result files](results/). Success ends with `All 7 result files match.` These checks use stored observations, actions, state and simulator receipts. They do not launch simulators, run inference or train a policy.
+
+The [v4.6 evidence release](https://github.com/JoMinsu-KU/jint-robot-stop-audit/releases/tag/v4.6) contains Online Resources 2–8 as standalone ZIPs. From each extracted ZIP, run `python -I -B verify.py`. The [provenance manifest](provenance.json) gives each package digest and a fingerprint of its extracted contents. The [original public snapshot](https://github.com/JoMinsu-KU/jint-robot-stop-audit/tree/84142905e704336361b6f7c118266a57a0699cbf) retains the earlier edition.
 
 ## Findings
 
 | Experiment | Observed outcome |
 |---|---|
-| Manufacturing cell, 20 later stops by the cell-specific policy | Continuations completed 12 orders. At the original stop, the fixed route graph excluded completion in 4 cases. The other 4 remained unresolved. [Replay](results/cell_replay.json) · [decision evidence](results/stop_decisions.json) |
+| Manufacturing cell, 20 later stops by the cell-adapted policy | Continuations completed 12 orders. At the original stop, the fixed route graph excluded completion in 4 cases. The other 4 remained unresolved. [Replay](results/cell_replay.json) · [decision evidence](results/stop_decisions.json) |
 | Public tabletop manipulation, 54 later stops under the original error-state initialization | 1 stop had a witnessed recovery, 14 could not finish within the available tools and budget, and 39 remained unresolved. Of the 9 orders completed by the reference controller **from reset**, only 1 also had a completion witnessed **from the stop**, 4 were ruled out, and 4 remained open. [Budget audit](results/public_budget.json) |
 | Short-horizon tabletop search | Across the evaluation conditions, 27 stops qualified for exhaustive continuation. The simulator executed 863 admissible programs without a completion. The two error initializations reuse the same scenes. [Per-stop results](results/public_budget.json) |
-| Changed manufacturing-cell geometry | On six simulated layouts using the fixed controller, 3 orders completed, 2 stopped after a documented blockage and 1 violated a collision constraint. [Layouts, paths and contacts](results/native_layouts.json) |
+| Changed manufacturing-cell geometry | On six simulated layouts using the cell rule, 3 orders completed, 2 stopped after a documented blockage and 1 violated a collision constraint. [Layouts, paths and contacts](results/native_layouts.json) |
 | Observation and tool-description probes | In 4 paired layouts, a nine-beam range scan distinguished the inputs. Both adapted policies still stopped in all 8 later scanned decisions each; the transferred policy also stopped in all 8 scanned reset decisions. These were single next-action measurements with frozen weights. [Later decisions](results/decision_probes.json) · [initial decisions](results/initial_sensor.json) |
+
+A separate [post hoc scan-only analysis](analyses/scan_route_control.py) asks whether the scans contain information about the existence of a route. In four leave-one-layout-out folds, the calibrated beam-count threshold classified all eight archived inputs correctly (four open, four closed). These eight observations contain two distinct range vectors. The outcome concerns route availability under the specified graph and margin. The analysis issued no robot actions and measured no episode completions. [Fold-level results](analyses/scan_route_results.json)
+
+To reproduce the scan analysis, download [ESM_5.zip](https://github.com/JoMinsu-KU/jint-robot-stop-audit/releases/download/v4.6/ESM_5.zip) and [ESM_2.zip](https://github.com/JoMinsu-KU/jint-robot-stop-audit/releases/download/v4.6/ESM_2.zip) into your working directory. From the root of a repository checkout, run:
+
+```shell
+python -I -B analyses/scan_route_control.py ESM_5.zip ESM_2.zip
+```
 
 ## Code and records
 
-Each directory below contains the unpacked files of one supplementary experiment. The original filenames and bytes allow the historical freeze and replay checks to run.
+Each directory contains the files from one supplementary ZIP, including a glossary for historical record labels. The [protocol chronology](PROTOCOL_CHRONOLOGY.md) links each time-stamped decision to its source.
 
-| Directory | Contents |
-|---|---|
-| [methods](experiments/methods/) | Fixed selectors, public actor views, shared manipulation skills, simulator launcher, pinned input preparation, geometry and original branch drivers |
-| [stop_decisions](experiments/stop_decisions/) | Stop evidence and reason-level records, matched controls, public case 0040 and table reconstruction |
-| [cell_replay](experiments/cell_replay/) | Twenty manufacturing stop prefixes, independent predicates and 88 recorded continuation calls |
-| [decision_probes](experiments/decision_probes/) | Scan implementation, actor inputs and 72 single-decision generations |
-| [initial_sensor](experiments/initial_sensor/) | Paired reset observations and 16 single-decision generations |
-| [native_layouts](experiments/native_layouts/) | Six physical layout runs, 27 recorded actions, geometry, contacts and verdicts |
-| [public_budget](experiments/public_budget/) | Paired action histories from 1,160 tabletop evaluation episodes, exhaustive-search driver, 863 individual branch records and per-stop budgets |
+| Online Resource | Directory | Contents |
+|---|---|---|
+| 4 | [methods](experiments/methods/) | Fixed selectors, public actor views, shared manipulation skills, simulator launcher, pinned input preparation, geometry and original branch drivers |
+| 2 | [stop_decisions](experiments/stop_decisions/) | Stop evidence and reason-level records, matched controls, public case 0040 and table reconstruction |
+| 7 | [cell_replay](experiments/cell_replay/) | Twenty manufacturing stop prefixes, independent predicates and 88 recorded continuation calls |
+| 5 | [decision_probes](experiments/decision_probes/) | Scan implementation, actor inputs and 72 single-decision generations |
+| 6 | [initial_sensor](experiments/initial_sensor/) | Paired reset observations and 16 single-decision generations |
+| 8 | [native_layouts](experiments/native_layouts/) | Six physical layout runs, 27 recorded actions, geometry, contacts and verdicts |
+| 3 | [public_budget](experiments/public_budget/) | Paired action histories from 1,160 tabletop evaluation episodes, exhaustive-search driver, 863 individual branch records and per-stop budgets |
 
 The [acquisition code](acquisition/) contains the stop replay, physical layout and model-decision routines. Run `python -B -m acquisition.check_records` to compare their reconstructed inputs, stop prefixes and geometry against the stored measurements. Its documentation identifies the simulator, policy runtime and assets needed to collect new measurements.
 
 ## Rerun public tabletop physics
 
-The offline verifier treats `experiments/` as a fixed snapshot. Make a working copy for fresh simulator outputs. Prepare the versioned dataset and simulator environment following the [methods instructions](experiments/methods/README.md), then set `JINT_RB_ROOT` and `JINT_SIM_PYTHON` to their local paths. The example below runs the fixed rule on one original-error scene.
+The offline verifier treats `experiments/` as a fixed snapshot. Make a working copy for fresh simulator outputs. Prepare the versioned dataset and simulator environment following the [methods instructions](experiments/methods/README.md), then set `JINT_RB_ROOT` and `JINT_SIM_PYTHON` to their local paths. The example below runs the fixed tabletop rule on one original-error scene.
 
 ```shell
 python -c "import shutil; shutil.copytree('experiments/methods', 'local-runs/methods')"

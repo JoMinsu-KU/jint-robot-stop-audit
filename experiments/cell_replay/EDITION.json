@@ -1,0 +1,26 @@
+{
+  "online_resource": 7,
+  "source_archive": "JINT_Cell_Stop_Replay_Evidence.zip",
+  "source_sha256": "03f6473443e8b5147a4b834e591b39d970f18d00945844883dd298476a98aafe",
+  "description": "Journal delivery metadata and isolated-mode entry points. Original experiment data, freeze records and outcome values are byte-preserved.",
+  "changed_members": {
+    "README.txt": {
+      "source_sha256": "497b2ab5a4fa12aa621c2627a74bab37f2ed91eef45d5d61daa8a3543532bc5a",
+      "delivery_sha256": "0acd9c964ee7a3e9ec92eb5d8c9c16b09e74ae23866bd338764664a8d82117b1"
+    },
+    "index.json": {
+      "source_sha256": "0f17dff6682b29076189be71b853e018fe51f2ae1db52973d5a63854535c1221",
+      "delivery_sha256": "06e15fe3de767f34d72d7b6b97a16e11e1bede42ae11476f146b4c81a874cf37"
+    },
+    "validate.py": {
+      "source_sha256": "44145bbf8ce005edc514e77ce16e14d0994060ac458d0df0f7f205fd653d7183",
+      "delivery_sha256": "b6025f59fa308e8d9d6bf1791cb2570dbad63e6d182410c58faf11879aa9d274"
+    }
+  },
+  "added_analysis_members": {},
+  "added_launcher": {
+    "path": "verify.py",
+    "sha256": "7ac26724918ff19a8ff0da1acb2ea4b189f5f9d6b7eb2304f0b392f2939f8bbe"
+  },
+  "unchanged_member_count": 26
+}

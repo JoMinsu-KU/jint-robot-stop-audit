@@ -1,0 +1,22 @@
+{
+  "online_resource": 3,
+  "source_archive": "JINT_Public_Budget_Audit.zip",
+  "source_sha256": "a09868b2028e3b3d7317145a5a61a294b842d9cb187b7b267d329317461fda33",
+  "description": "Journal delivery metadata and isolated-mode entry points. Original experiment data, freeze records and outcome values are byte-preserved.",
+  "changed_members": {
+    "README.txt": {
+      "source_sha256": "43ed3991837f4fd7b8ada55cddc35f6347190842b440128e265873d2973d8967",
+      "delivery_sha256": "f69a0fde3e871a93091fa80a67df9a70f54cac5a284e96c3e3fdf4ca73dc573e"
+    },
+    "SHA256SUMS.txt": {
+      "source_sha256": "1584fa27bb010b835ae720610e710edd6cd44305059ece8068dfbd087767ffb9",
+      "delivery_sha256": "00f2aa7bf40c60580f468a8836db32263c7d271622460b4603470ea9ff264a83"
+    }
+  },
+  "added_analysis_members": {},
+  "added_launcher": {
+    "path": "verify.py",
+    "sha256": "5a1cabf4ab18ed338fa7d413afe4886c4ab7ad1cc8c888aa468b24df06fc0742"
+  },
+  "unchanged_member_count": 871
+}

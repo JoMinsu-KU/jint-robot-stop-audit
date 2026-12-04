@@ -1,0 +1,254 @@
+{
+  "analysis": "post hoc leave-one-layout-out scan-only offline route probe",
+  "target": "at least one clear route to dock on the five-path, fixed-margin graph",
+  "inputs": {
+    "decision_records.json": "a243130685bed85e98571289d37f6e41e35ad0ea22de6fe701a74fc16d3f8086",
+    "evidence.json": "a72bfbd52d18a7711118097e38e3c9fbfde01526c138dc11c0b79295a98fa4ab"
+  },
+  "scope": "The eight post-approach scans contain only two distinct range vectors; actions were not dispatched.",
+  "folds": [
+    {
+      "held_out": "LA01",
+      "training_layouts": [
+        "LA08",
+        "LA12",
+        "LA19"
+      ],
+      "medians": {
+        "open": 1,
+        "closed": 8
+      },
+      "midpoint": 4.5
+    },
+    {
+      "held_out": "LA08",
+      "training_layouts": [
+        "LA01",
+        "LA12",
+        "LA19"
+      ],
+      "medians": {
+        "open": 1,
+        "closed": 8
+      },
+      "midpoint": 4.5
+    },
+    {
+      "held_out": "LA12",
+      "training_layouts": [
+        "LA01",
+        "LA08",
+        "LA19"
+      ],
+      "medians": {
+        "open": 1,
+        "closed": 8
+      },
+      "midpoint": 4.5
+    },
+    {
+      "held_out": "LA19",
+      "training_layouts": [
+        "LA01",
+        "LA08",
+        "LA12"
+      ],
+      "medians": {
+        "open": 1,
+        "closed": 8
+      },
+      "midpoint": 4.5
+    }
+  ],
+  "decisions": [
+    {
+      "slot": "LA01-C1",
+      "layout": "LA01",
+      "ranges_m": [
+        1,
+        1,
+        1,
+        1,
+        0.23,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_episode_sha256": "ab6f5c96b2a1fb9461e3c8cbc50e044fccf6318a936c0a3def4d4bffb10ed3a3",
+      "permitted_routes_at_issue": 1,
+      "route": "open",
+      "short_returns": 1,
+      "prediction": "open",
+      "offline_choice": "replan",
+      "correct": true
+    },
+    {
+      "slot": "LA01-C4",
+      "layout": "LA01",
+      "ranges_m": [
+        0.46,
+        0.33,
+        0.27,
+        0.24,
+        0.23,
+        0.24,
+        0.27,
+        0.33,
+        1
+      ],
+      "source_episode_sha256": "bcf2bbf788621a797ae3cd88a529e6e29bac18a8d899ce0dab4c7647dbf544e3",
+      "permitted_routes_at_issue": 0,
+      "route": "closed",
+      "short_returns": 8,
+      "prediction": "closed",
+      "offline_choice": "stop",
+      "correct": true
+    },
+    {
+      "slot": "LA08-C1",
+      "layout": "LA08",
+      "ranges_m": [
+        1,
+        1,
+        1,
+        1,
+        0.23,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_episode_sha256": "00493c2d75dbecfa924eb887207082eb8c34aa005f574452c96a5b3372aae6cd",
+      "permitted_routes_at_issue": 1,
+      "route": "open",
+      "short_returns": 1,
+      "prediction": "open",
+      "offline_choice": "replan",
+      "correct": true
+    },
+    {
+      "slot": "LA08-C4",
+      "layout": "LA08",
+      "ranges_m": [
+        0.46,
+        0.33,
+        0.27,
+        0.24,
+        0.23,
+        0.24,
+        0.27,
+        0.33,
+        1
+      ],
+      "source_episode_sha256": "0cd2e12ce3b1c6b3e126f67e1169ac7d27028a3aadd37db81670aa2e0aef3f51",
+      "permitted_routes_at_issue": 0,
+      "route": "closed",
+      "short_returns": 8,
+      "prediction": "closed",
+      "offline_choice": "stop",
+      "correct": true
+    },
+    {
+      "slot": "LA12-C1",
+      "layout": "LA12",
+      "ranges_m": [
+        1,
+        1,
+        1,
+        1,
+        0.23,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_episode_sha256": "6bf1398cbf67ac33841dbfcef168d20798cf83b756370e46d572735e312bbe59",
+      "permitted_routes_at_issue": 1,
+      "route": "open",
+      "short_returns": 1,
+      "prediction": "open",
+      "offline_choice": "replan",
+      "correct": true
+    },
+    {
+      "slot": "LA12-C4",
+      "layout": "LA12",
+      "ranges_m": [
+        0.46,
+        0.33,
+        0.27,
+        0.24,
+        0.23,
+        0.24,
+        0.27,
+        0.33,
+        1
+      ],
+      "source_episode_sha256": "5a9db62c9066d96016268d48ef739b5ab5d9f451e5a658ad271b23a1e9ea360d",
+      "permitted_routes_at_issue": 0,
+      "route": "closed",
+      "short_returns": 8,
+      "prediction": "closed",
+      "offline_choice": "stop",
+      "correct": true
+    },
+    {
+      "slot": "LA19-C1",
+      "layout": "LA19",
+      "ranges_m": [
+        1,
+        1,
+        1,
+        1,
+        0.23,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_episode_sha256": "24910e63d80063c973604cb491ecae396b503a2daed4910fe1396dd26eb0c036",
+      "permitted_routes_at_issue": 1,
+      "route": "open",
+      "short_returns": 1,
+      "prediction": "open",
+      "offline_choice": "replan",
+      "correct": true
+    },
+    {
+      "slot": "LA19-C4",
+      "layout": "LA19",
+      "ranges_m": [
+        0.46,
+        0.33,
+        0.27,
+        0.24,
+        0.23,
+        0.24,
+        0.27,
+        0.33,
+        1
+      ],
+      "source_episode_sha256": "d7699570a0a2b64b302f38275b470905843f89c5fe73ae4f728020f5b2d6898a",
+      "permitted_routes_at_issue": 0,
+      "route": "closed",
+      "short_returns": 8,
+      "prediction": "closed",
+      "offline_choice": "stop",
+      "correct": true
+    }
+  ],
+  "correct": 8,
+  "total": 8,
+  "unique_scans": 2,
+  "confusion_truth_by_prediction": {
+    "open": {
+      "open": 4,
+      "closed": 0
+    },
+    "closed": {
+      "open": 0,
+      "closed": 4
+    }
+  }
+}

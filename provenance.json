@@ -1,52 +1,65 @@
 {
-  "study": "Can the Robot Still Finish? Auditing Recovery at the Decision to Stop",
-  "supplement": {
-    "filename": "JINT_Revision4_1_Supplement.pdf",
-    "sha256": "860a60679b117042a610e21aa191060ae336435c60266c5ad20e44c817989ae1"
-  },
+  "study": "Assessing Task Recoverability at Robot-Initiated Stops Using Simulation Replay",
+  "edition": "v4.6",
+  "historical_commit": "84142905e704336361b6f7c118266a57a0699cbf",
+  "historical_provenance": "https://github.com/JoMinsu-KU/jint-robot-stop-audit/blob/84142905e704336361b6f7c118266a57a0699cbf/provenance.json",
   "tree_encoding": "UTF-8, POSIX member paths sorted by code point, one line per member: lowercase SHA-256, two spaces, path, LF.",
   "experiments": {
-    "methods": {
-      "original_attachment": "JINT_Methods_Code.zip",
-      "original_zip_sha256": "41b7b709e0bcf5eec8b826836fab475258de2c9b717795e13f1fe58e78e68cf2",
-      "tree_sha256": "8d50eda0d260a70d12443cecf81500c2712a199a847718ba4bc677c812d8e137",
-      "file_count": 256
-    },
     "stop_decisions": {
-      "original_attachment": "JINT_Review_Evidence.zip",
-      "original_zip_sha256": "8a501cb310a3a6d2118e4441e3e0f059c328341e6044ab3da83e5b53998fcb81",
-      "tree_sha256": "50b975b39ed917b66be0397817b241836bd4c8b0e483976fb9cce64b890ae758",
-      "file_count": 7
-    },
-    "cell_replay": {
-      "original_attachment": "JINT_Cell_Stop_Replay_Evidence.zip",
-      "original_zip_sha256": "03f6473443e8b5147a4b834e591b39d970f18d00945844883dd298476a98aafe",
-      "tree_sha256": "362651432f2f191e28777de181b6f93bc0807229000399034fc96164531f2ffb",
-      "file_count": 29
-    },
-    "decision_probes": {
-      "original_attachment": "JINT_Decision_Probe_Records.zip",
-      "original_zip_sha256": "da841344b262295d57c804a72b361a43c58b8b2daf89ff161a3279ce6aa79bb4",
-      "tree_sha256": "7969042558f2389b43b80382d49b0f8773eadd5bbf70d8b06e290dd3edf6d45f",
-      "file_count": 6
-    },
-    "initial_sensor": {
-      "original_attachment": "JINT_Initial_Sensor_Records.zip",
-      "original_zip_sha256": "ccefd93b9e8be83cb39b4e6214d98f579a8f28d461aa58778148b41b6f68b15f",
-      "tree_sha256": "ba72294dd9fed3246cac74bbb92fb25fa3413b8e7ff9abfd96906f9a34526e26",
-      "file_count": 6
-    },
-    "native_layouts": {
-      "original_attachment": "JINT_Native_Layout_Records.zip",
-      "original_zip_sha256": "3f0f35e771b57762a23be8aa869d331cac9d2171d8eba77f2d31d5ae2ed35acf",
-      "tree_sha256": "a517f20622f274a225ce3eae114ecb2026a464d3c6bd6d53316567ab80441b6c",
-      "file_count": 62
+      "online_resource": 2,
+      "archive": "ESM_2.zip",
+      "zip_sha256": "97074ecccefe6c445e3cf8b20139e1e9cc093d9acaf9f076cd0cd9c8495cc550",
+      "tree_sha256": "3bc5011c6419a4ce3ee3ca86f5ccfa257a4a000f00d4eb39081559c61ebb07d9",
+      "file_count": 9,
+      "original_zip_sha256": "8a501cb310a3a6d2118e4441e3e0f059c328341e6044ab3da83e5b53998fcb81"
     },
     "public_budget": {
-      "original_attachment": "JINT_Public_Budget_Audit.zip",
-      "original_zip_sha256": "a09868b2028e3b3d7317145a5a61a294b842d9cb187b7b267d329317461fda33",
-      "tree_sha256": "19db32c43abea70f697246e0670bc3bde98d8d52c62f15eaf7668ae643dec922",
-      "file_count": 873
+      "online_resource": 3,
+      "archive": "ESM_3.zip",
+      "zip_sha256": "8f0778d2a757a8c7d02b3ef1cb3b4abe4c34b95c818a7eed65751a4dc7ca0fe9",
+      "tree_sha256": "aa8dde86ece00cca33e760ffa2af2abe535559db8bb8be2e229c19db2e4b0226",
+      "file_count": 875,
+      "original_zip_sha256": "a09868b2028e3b3d7317145a5a61a294b842d9cb187b7b267d329317461fda33"
+    },
+    "methods": {
+      "online_resource": 4,
+      "archive": "ESM_4.zip",
+      "zip_sha256": "2a0e69a2c921ea366a2402b0bb9da45f22d1da4beea7dfd3235462a8cc539563",
+      "tree_sha256": "60fb3614d91b7b2520743e27131639c80c21737f6e097e806010da0376ef7065",
+      "file_count": 258,
+      "original_zip_sha256": "41b7b709e0bcf5eec8b826836fab475258de2c9b717795e13f1fe58e78e68cf2"
+    },
+    "decision_probes": {
+      "online_resource": 5,
+      "archive": "ESM_5.zip",
+      "zip_sha256": "4e51df0d55364db54d9643ac8d35a65fc20d15ea34da7705e3f23d7e46d99895",
+      "tree_sha256": "039ad9fbc8e943c0a1af5f03e4f49519ea97a24eef1f375eeb09ec0a31f08e2e",
+      "file_count": 10,
+      "original_zip_sha256": "da841344b262295d57c804a72b361a43c58b8b2daf89ff161a3279ce6aa79bb4"
+    },
+    "initial_sensor": {
+      "online_resource": 6,
+      "archive": "ESM_6.zip",
+      "zip_sha256": "65a8c5431d80bbe933538ba0c28ce01e55d32638acb6fd835acff8209328627e",
+      "tree_sha256": "fde3cbc6103f92f0f7d6eae1ea387de349e9452c746b00e71c6b811aa5c37c9c",
+      "file_count": 8,
+      "original_zip_sha256": "ccefd93b9e8be83cb39b4e6214d98f579a8f28d461aa58778148b41b6f68b15f"
+    },
+    "cell_replay": {
+      "online_resource": 7,
+      "archive": "ESM_7.zip",
+      "zip_sha256": "969d69532c7bbe1161ab9bbc6d36bbb6c1e606b91c86728e6d804d37eacf8996",
+      "tree_sha256": "7473b3bc805227a145757149c49e76336d6fa940c72e0876e5edcc551e797d1b",
+      "file_count": 31,
+      "original_zip_sha256": "03f6473443e8b5147a4b834e591b39d970f18d00945844883dd298476a98aafe"
+    },
+    "native_layouts": {
+      "online_resource": 8,
+      "archive": "ESM_8.zip",
+      "zip_sha256": "c13e72466a88f4d12174cb2989a3b624dae053cf78a56e967459978464ddad34",
+      "tree_sha256": "fe9214d60544456e856128de7e8cbbe1c9a077e61f8018e1cf0db3121b2be5b8",
+      "file_count": 64,
+      "original_zip_sha256": "3f0f35e771b57762a23be8aa869d331cac9d2171d8eba77f2d31d5ae2ed35acf"
     }
   }
 }
