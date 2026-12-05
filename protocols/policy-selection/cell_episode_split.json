@@ -1,0 +1,492 @@
+{
+  "salt": "cell-adaptation-validation-v1",
+  "order": "Ascending SHA-256 of UTF-8(salt + LF + episode_sha256). First ten episodes validate.",
+  "input_sha256": "f4deef2e68f637ba75590ce32146f920122c89f5249e1cad4ca4d049466fa1ab",
+  "episodes": [
+    {
+      "episode_sha256": "031b9c6464f0356363981524fe20e70800681a5eda7ce75482ea1c88600dbeee",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "03ec5f40c0c170008eeee18bcaa2240d731a91a9217a2e3452f73a1cfd8b9733",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "05076740ddc49abaa18a6026b2f6978774456cca77d5bc0354b856d95bae4077",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "06b737fd8010ee0eb260a261435bd51b3f70a0f8de5cb482663ff20c4dcf6ab4",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "07e48a8df9107a1f3980738055114db33945e17c19b2d868b8072ae44e155122",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "086396cdd5fc909ee420c8c48240ce5007e83bd9329f8240476229c35bb1c2e2",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "0a5b2512c23c062a994e19a4c8d429ac81a1590321cf1c0e5398c0888060a294",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "0d34d4c236457bea675fc12dee77a2de14b37dba7e6c36468a501acd45e02a69",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "1053b40211da6b54ebe48e583d62b23de44a76383fc1c020fc43a3e3b195da1c",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "113dc250b761eeddfd5594e3727cc6b513b50559f5ef7ce7e0da921e023ef3d2",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "13451c10dcf02ae072d25523eeb5372d3fb56414bc4187ad8e8bdd7b67533926",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "17c907e6cd61d019d9576645affce3e43aaddefc5e29213c005fd89a4dbe824a",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "18209df7ac399d1348b857ab96edc0f71eac91880fdc26f877cb6c3fef8ee95e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "1c0c9610b3931d7ca33f623ded698efd56d2488c1b2efd2d7ccae99ae3616d1d",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "1c7eab1f502416b1eb176ce975d4403c5fd8c628f13667775f14eef2af303090",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "2654663366928e6c0266250853f859540428763f0e85d79cd8ddd6dd901f7393",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "275fb90c0967404ea3ef9186c3c2ec17c0cfe83f796e993587f76cc8a930384f",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "27aeb0855359a0ee27851ba45ca080fa84fca6a7cd9b79b719ea9f218d68602c",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "29423debf2a63bfe0f622a53e4d4ea77a32878cd444588aebf7415a5864daffc",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "2a3eb80ce0c9f6fa19db2ad0713ca0295deb8c781963971f998aeab45f1e2d79",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "2a462f7838ba8e3424f4eefd4acab33b7c16143d7420697dbe758e45b73a4ebe",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "2aa48c53db62af57e29f2fbb09572fd7d508349f096d7ffaa0cdc370dcfe80e3",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "2aeb9d576a3aa0ef15173f45fcdf57ba7b196f6c95620263eb1c45829f37bed8",
+      "role": "validation",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "31cca3d3f6666b1dbb3016cbc6f0d46cc9724d667f4a4ebf3c623dd30bff31e9",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "35694320635e545ffd35c58841422812b014c0c31fdeb7a4d0d873853295d57c",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "3bd7e1711f8128c9ec40c9fe6529ac4d434f48fe6319c1694e72bcb05f82733b",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "41baa2f76ff93661edba827d90e78a2ae70b9f3ad114bcdc9e90da626a35ebc8",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "42fa3ba2214b1ab8f0f6e64d9c834cfe2ce44be35992efa925eb314a517bfaf4",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "44d9e76e6e8667988985c5ae32bdbb7044c20c4da515ad119e6468f0c74cc9f1",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "4872a16bceb9ac89a6be217a50b172b9536ba26d14ecbd6ae6ac7e31fd68214f",
+      "role": "validation",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "4a668174ab6265d4b452da00ea652d04358e2218d2de2c45e85b64a7f0288dcf",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "4b30aa955c4714303a3bb6fafbc556617fff6885c611c600403d1a3b44e9b191",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "5862cf1e1a4f5a42e70933bb0ebacc372444856b87c252b0ef84abcf52f3db89",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "5880bbcdbc79a98a3405bd51f5a6d132fc35ea30ac76add3dec418fce3080441",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "6039691bfb83965210722f78eb0e74140d1c7aabec552e271f8d6cedda81f1d1",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "6366b8ed22a9114bb0064463689249d6aad17eab2f60e4f973f05017f456c96d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "63dd0896560c1895a16a86481f7d6ce798b11876b02f32ec2d3b41adf3be98d2",
+      "role": "validation",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "68ab3a89fc7b31a4a445e6c21ec788eb983d9635be98f14d4cc688fdfbb45044",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "6b896de76bd5692838441dfe3dc6176dcabde2a17c3d3af48fa01a925dd0368d",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "6be9507220906127ad63bd72de14abd04a28219d570bf81d35efbe5a0a72c372",
+      "role": "validation",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "6c97a0da3be10c26ef782d8cef029c544e9875587551998597ad78c7dc5c1810",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "6d178cf9ff29b3ea7f2a2cc5ad7ecd2a235e29c4062963332c35ae7a2a1fe516",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "74154fbd4d3c16500674685bf293146020119b63922b6985674e958da157c806",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "78a2f75031bc70d4950a2c6d92830515126108ad5364586cc5def49e1aab7ec1",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "80fb93ad958e9934d99addaafe1b4faf5bbc4508454916f1999ce671bce8f791",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "837095c44731744e1a1235de7105af20bf4f1d3978b30b4632ad038a48c89668",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "83796164b135a206164aaee510f1e1efb1495d803c473c433602ac25b4941c78",
+      "role": "validation",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "8f04b5635ce4b0b0149cbac65e8485d9b00adba8e2ff42fe146ef1eca2d5c970",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "8f1fa5ca4e1e9c5764347ed63aae6b193dcb7a9644cdeb76d80ebde479ec50f2",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "8f9b08f1c1d946319f800978a852040554aeab87bae9204e2272df6e0e990a0a",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "965770cb06273be1988b22164a4a3680c535e9a7807a0642f05ef958627cfdca",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "9889998adf43d6196179f99f1d225d01f78ba7a01c61cad71c6582e4a0a2d885",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "98dd04583d1f728b96dec9b31e4a357d6fe7c955df3d7fb98df6a922f70e3165",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "99754ee40ecb11bbb819992fd31cee6ce26366b93d2492bccca59783304df122",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "9cf69fdce0468358a1b7d1ce20f41e77ba6e2f0c0308b713c7597ce1e6a894fd",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "9d1c9235bf9676614512170280af417c24ea94dc47affd0ecf2ec40cd098bca6",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "9e92fc3d73f3c7e7f8af277cc0e3b8417a104ca18d5d17e9a8ba70c1d42d26dc",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "9eb9b0ccfa2daba6d252a9be4e2ef2bda7ed776c01c0103525510890c5843b07",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "9f2656761a04318f162d86ebd3a8bb4c3d434ceded50c4c7f81d0af58b4a4c64",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "a000e444948e8d2a26fb0c787723a664736880a7014804e19feb53d5742286cb",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "a090a510c4aa1a465aa9950fa60a9b7b1361041e59f0635f5828e2a25c33ae14",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "a141d76b0ece14cb02eecb4f924ab6852c03694eabbb3f19b168c4c29d1c5395",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "ace3949c0a851d5815f2befb99dd5cb3b42635c27ea3e2b5616c812840ddddb9",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "ada1cb2412098c7089324b2236c2cd87d7ce7d0fc2dce68eb0e68b009969c179",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "af668281cfbd54cc34eb71b0296736787c5a1ce145509541f6d2ec7e3d2c4de4",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "affcbe3b66d49bc96b372119a8e63f627a616866f9d27855fbc35581b6e66f3a",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "b03219e4d9e99f8ba7f54b94db2bf74e0aab060dec598d0867e0882f9f59d071",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "b483760692102441f8e8a1e3727761d1855402c7a3be2b717a530767884a45a8",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "b848ac19ce8a4ae8ab91f7c0d96f8bc97c8414ab303b786c57478ba29fe4a079",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "b8e5231c219f19bc8688bdef13a71f4246554f68839163bda02c12aba1f8055c",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "b90969b571ff1a25b60ecaccc65733dbc5812a4d3122e6d16741f3d33c734005",
+      "role": "validation",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "bc0f4959f5c45cd8e9036a818c6b7db59526d7bd3d24f53759dd21f306cb8fb0",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "bedcce15161feb543cd3b81eb816180628070ce5b8760de5f5e1312e554a6506",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "beed38a1e6d6dd8c84293a8bd2d61c0c63e415f9ada7bfedab26e09163a0b07c",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "bf06fb3b0a099a550c5de43c5056b72d31de1c016f05ab882364e6bbc3916e1f",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "bf38a1e72a16cb7b2ffab347b0043c39006fd58ffa073ff184eb4572394926c9",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "bf461fba91b482f01ac1a2337aa16ebaa3d1090d9f46ded28d14bbaf88e337d7",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "c26add8ec1239c716f5cd46a94155e83f37b73de602c74c2b28af97c2cff5c56",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "c321bb5e073845a4d34f8aaaa546f143a629a54e50a9fb63a981679ac095d2f9",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "c88f1acb1a5d8932a09e74eb69c15bf68580eff84759defce08365ee84b799aa",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "d0f0ae0589ec88308119ca23d8666fc43d4d89ee188931175131d2ec53eaba80",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "d29b35b24c0aa5423830bf961af32fd6defbe7ff147efeea6eb4fd85a8409478",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "d55fb61ca8163ce3e8fc6959864ff03a3c46f50b14cc27f39dacffaab5730cb2",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "e17ad0d21becb5342662cdb0a28dbc4383386e11373b75e283ad41f859836ecc",
+      "role": "validation",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "e36f60d3b0231015f6bf264044a601605574fa04b70147dbfbfe085c7afb6582",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "e5dc46493f532e98b677e897d381b34603ad18e8aceea85ff5a9b482b1cb3e05",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "e671ba99363f850fc61e38d3776a41052472ad9a99880a497a26e000f4631494",
+      "role": "fit",
+      "decisions": 5
+    },
+    {
+      "episode_sha256": "e743827289f04621a2cd21769c36456fa44177ef81958132ebe9f938fa204827",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "eb7ec2dd3ac0bccb85a1dd672620a2fbfad2dbbe52f5a4f2cf39d002428d838f",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "edc5edc624dd8da7476eb09cbe0221d2480e52598d0070d0110db62edd383402",
+      "role": "fit",
+      "decisions": 8
+    },
+    {
+      "episode_sha256": "efe4ed90c83c4e37c35ae7e2f64fe4a272af0a4a1906bb6b36c9999fd905a377",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "f63d9a5d6844cd5a499cde914849c3addb344c5a95dfeb601fbcdcd463fe6616",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "f6a60aca5a4d4a5361953fee3cee78d6ea22e79554f17b561d7c951cbf35f3bd",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_sha256": "f896d6690c159d824ab74aa34e0f4d2108d46375011a273f00b65bcbe578e8e9",
+      "role": "fit",
+      "decisions": 7
+    },
+    {
+      "episode_sha256": "fadbde1cfc67f1e8dee60c9aa9d832bcb6a0915825689b07b620d2f5eaa87612",
+      "role": "fit",
+      "decisions": 6
+    },
+    {
+      "episode_sha256": "fd2cc1e612c58179cf1352b47fa16438afb943d41988b461812b68a96dbc5c66",
+      "role": "fit",
+      "decisions": 6
+    }
+  ],
+  "fit_episodes": 86,
+  "validation_episodes": 10,
+  "validation_decisions": 51,
+  "criterion": "Among two epochs of training using fit episodes only, minimize mean negative log likelihood per supervised assistant action token over all validation decisions. Use epoch 1 on an exact tie. Exclude prompt, padding and non-action tokens. Invalid/non-finite losses are an infrastructure error. Never use downstream evaluation outcomes for selection.",
+  "adaptation": "Initialize from the selected transferred adapter and train two epochs on the 86 cell fit episodes. Select on the ten cell validation episodes. The historical four-billion-parameter adapters keep their original training and selection."
+}

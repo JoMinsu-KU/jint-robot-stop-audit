@@ -1,0 +1,3508 @@
+{
+  "status": "Prepared locally before any additional policy training; external registration pending.",
+  "input_sha256": "242d109ebf7865ab8e8bfcf5a6a5d3014bc462572ba69aad1362761cc78132a8",
+  "group_key": "episode_id",
+  "split_rule": "Ascending SHA-256 of UTF-8(machine-tending-policy-validation-v1 + LF + episode_id); first 70 whole demonstrations are validation and remaining 629 fit. No transitions are shared.",
+  "fit_episodes": 629,
+  "validation_episodes": 70,
+  "fit_decisions": 1276,
+  "validation_decisions": 144,
+  "criterion": "Among two epochs of training using fit episodes only, minimize mean negative log likelihood per supervised assistant action token over all validation decisions. Use epoch 1 on an exact tie. Exclude prompt, padding and non-action tokens. Invalid/non-finite losses are an infrastructure error. Never use downstream evaluation outcomes for selection.",
+  "episodes": [
+    {
+      "episode_id": "teacher-episode:002a2e620ac84eb594af082d63a9e1d5",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:00b97cd7b09d430cb276d89e224d443d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:0174f73e20614f2bbdce40b91ef981ec",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:01a2442cf6dc4dd683399f9b5c0c8284",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:0221ef2d17d24197ac8da811a34d9db0",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:0256da5e54764603b27d15154f6c8061",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:02c6eb96d7194ac89711195b18a8c14b",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:03673543b18b4f7d9e562c6443445ce5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:04eda67f6b194e599a604790746b5adc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:04f8e83ef6974279bc7ec3c0710f1988",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:05198d7a06de4a1391b89e0f86be8d45",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0538614869b8499f8eecff96d3315c9d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:0538eecd97f349ce88facf2c74abd9cb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:05533b8a4010470d885d8059f3d987a6",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:05a6abffb0564628b3995a0b24f4cb77",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:062a3591abb942c488d16070991a11f8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:075502a8a3d74170b12ea1e53496ac75",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:07f4d5bbf26a437eb876dbe54d9523f9",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:080aed18a908429cbf41183c521778e2",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:0813eb862d2d47b5850a1e028e3fee57",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0866f3eddd084481ac507df03513ff1e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0952779760a24a9dadd371b791ec96b7",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:0999c67c80eb4c3d8509d7d5c656368c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0ad2a7fd309a463f89b456337daeb116",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:0b3ab0b1c6824ac48e593cc972fc49f3",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0c046819c6c043d8a81d0e0eee9e52b4",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0c08fcc03c5b4cb982f04d6d3ace834a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0c4981e6bbef4583a5633b9169ea1f1f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:0c5ce2b7784448afa231eca298b8130e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:0c7396bd2d544c48b0c176148006e2cc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0c73be0fca754ae5986fa2e88f887845",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0c8115f33f554482a33667f2f92a8e8f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0cb829cc5684452e9b02bc2e3984e014",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0dae1ea427f3495c93f9938087ef61f7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0df95ad2d5344a75bde39981b2863a2d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:0e2b1d1d374d41259a1bd00af529f306",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0e2c6aa5627446f4a1203b9b682f4002",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:0e3213808cb649d9b732de698cf184c3",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0eace5f8aeb2469f832e1951d6d0d3a5",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:0f46e7d893e6443fbe0859cbea939e4e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0fab97a6d25c48d78ec4c1e8fa8e5461",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:0fedc4d362ce48ccaeeac3aec83b988c",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:0ffc8b497997416699c16e1cf9faf202",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:109e94c2b67e48a6b89fbf0d7cf72224",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:10d7f4f852bb489b93fd2a8bb0e3b617",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:10d9673e75b84a1d94f8d092ec6f1889",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:10de0322fbc1451795113e58000b88f6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:111e64f00f1f47eea28b6f73ea9f8c0d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:112c125ddbec4d40bc0b29c592772bc6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1159709fa0cc488a9d1fdddbed3be891",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1190424d1a6a451f84bd09526c21ce45",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:11e3a362072c424fbe0cb9179dd3f99d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:12201755d50c4d2eaddd1d08cc5a9eef",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1251c5de8130412a9a417715e2ec7be5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:12746a3eaba241ddb3974456465c8674",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:12911ff6fd65471a817356edc5271bf0",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:13096c32835f42a6a27a6c68052cd472",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:136ed9ff34c9486fbc9b3978bc13abad",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1373dbd89cf54355bf9adb27b6a0e14d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:13b85b83d92d4ff2abfffb65752672af",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:14ab616be0a443b8ad52ef55e63c4a58",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:152cfb3c704a4425bd10042245df1cf7",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:15e2827da2494484ac80d26994d62231",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:15ff939703b6498092b1ab2e0e9024c1",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:160f1f4d131345d1b4d71c759916aff1",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:16849fc161d6432aa9c2209551b93e77",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:179b51d2310841c0a46103392c80a01a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:17db34c7f4f948559e323ca9f4b2e1ba",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:17f20635090547c7bc11aee37ffa3c56",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1829e803392d46749710dcda989c77c2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1835cc9d63474696a2d3c07adca29bb8",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:185e93bedc094aeb9d29fbc08a7c5c0f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:18837ca78eb4412db4147a252e4e97e4",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1888737d96fe4a17887943cb93ba7169",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:189f9b1a66b945e6a3f0aec0d569b7a5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:18b9e46dcbfb4a05b4fc14f0aea6fa3c",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:193a4832a71740f2be242e3c80483596",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:19b18487e98c4bdc81d40eaa190919e1",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:1a22ef48cb8b4edcb45d73256c8cbca2",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:1b776747343f465c867330fdc55712eb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1bb9a2297d9840e3ae16b60e4c975dcb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1bcb919fb4384fc98a5b00a718cba723",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1c24c2e7610e46d48a323e87fc4f2f05",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1c2c2d204e864768ba7796ab3ac885b9",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:1d45ea90bdba45e2bb7310e5763018d7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1d69f5909c2f48ff8a3083a7812c89eb",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:1e13daf7e94a4bc5a23860b4c126ee37",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:1e696b5d20b74614a22e0f197f56938e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:1eea2719c5604ae6a8bfcfa6b8c5959f",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:1f1d68cf4d0f4eda8784dd59a6b0fbf3",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1f4731580e5d4dc98d1a8b39979b64ca",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:1f620d184983482cae5b082dd4a6a0fb",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:1f89816c12fb42eda14bdaf77cd11d02",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:208587e609f54751b922f78c8b416174",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:20bd1ef2e06d4e5c9655fad3b3089916",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:20d9d8f1f6564de38341a5477f011162",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:20ea2e0f3bec42e0bb406e5ba4f332e9",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:21eb681d5cd646aea7dae92b4eccee55",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2202f9900d4341b6a04dba3835c5ed74",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:22041f02a20c496ba42d82513c5aa61d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:221ed32b6e9e4c699b67fd844f4072e1",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:22472285c2124324b62ee7af851f3767",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:226fccdd0ca14fa38b303a5660e2fa64",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:22ebe4fcb1234df1beed76ff1a2fbe7d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:236277b2946f4764bc6739356257e6e4",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:23d928d51df54667bcc560da483d624f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:24068123534443c1a350b516f996201e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:2408f42fdd50472f8ae4137f4287833e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:24241c72bf274b8daa1f48d083ac517f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:24b904a923d64652a379fe57da02bc74",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:25b2e5b685d64089bae01925cb8315cf",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:25b4039e30004593ab2896c13c0b1c11",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2664348306f04b7da9943f2dc2138735",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:276b2bd3c5214ad49b887f1b9672819a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:27cdfe932b114850b55602d0fb1407c9",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:284568467c6f4d3c8a52a82c4f61614b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2862c753ca6d4d25818f225e58a3a8b7",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:2863401c50ee4968bfabfca338ab1efb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:286ee76465cc49429ff7411541cd545e",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:2900bce1c0ec489fbd076a9e60438523",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:293e396987ca49e2a6012db031703630",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:29f73383ebf844c9973807e26d46f544",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:2a481ce2d4134f89bda78f9ee9dc8ca5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2abaea57eec54b369be3f585956f569b",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2ad07c1e85ad4566b963dea8d84c73ef",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2b20be56d50543efa2b75007a46a1382",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2bd6cdeae7ae4f84b9ba11bac44e2df6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2c51c5e98ea649a6a45054f124d17b96",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:2c79cd704d03457c86dc5a8bebc6c68b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2d1ba4b6d213451e991cb9ca8a48bad9",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2dea9296f45e42c0947d8a80d82b76dc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2dfd323552a94ecc94ec9a677f29a44b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2e0defab55e44fbbb7878e0eccb13f01",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:2e4ce34809f14c448a8eee8ca9426cb7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2e71a2450156419b8f5a5ab84577f8d7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2ebe7dd54b044eff985f95d0f3c2118e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2ef74edda8774bd2b73ad973e26d92ff",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2f320437107549cbba6d8e374f029322",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:2f3b377aa6c64f818fa955e90a410472",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:30269edf7f8a4fa795f19a8fdba4e98f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:30a647b411f74cbe96ee85b6b174916d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:31605b1aa8414ec9b283f388a715c778",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:32495b5a4eaa4d1c964fe099f0f3f2f3",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:32765f97c65645c198559734d3f8ccd5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:32b4922d65ec4a21b8b0ab39e2dddfcf",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:3314db80f5864e8b942fbc0d4ea15140",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3358fa9b724b416996f22b43fb7ba67c",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:340ff42a282a4b94acd80145c68bb2c7",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:3474d77f587d433baf532de9e034bc02",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:34bccc6e377d4ff99f914b202c53952c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:35ce617b88814c22b668a72990c0b914",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:362ba1a35da74d659f8566718e6856c6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:366c5e2a08e446c6927dedf6c272a1bf",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3712a755534c4628a44b322dd13c2f3a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3744d4450c7b4c13bd05eb630fb78ae9",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:37bda821003847e28c112640e3b5c0ce",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:37d1b22c45524bb68fad83a92f84ba5f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:3904e67517924fc685be7ced45397000",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:399e7c9efa3d4365866c935809d28c9f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:3a350a4b1a2e49e99ce3227325668846",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3a5d03c68c874fbfa92f2a6af6816256",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:3aa0c4f43ba24f1296cbe4dd6e045377",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:3b2cf3b9d4c54e32abf160750cefb19b",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:3b3790935854413fbfc4047797118eb2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3b516b845a804c4d83feda7e66e95f63",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3b97e7d86eab4e1180abdab67ff1e90a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3c11f6dc706f4b3aa1957f4026bcdce2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3cf23f8c30de43e580f6056f166617e2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3cfba66e69214280b7438d8e09218539",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3cfe7c41e57f4e1abb29a1ca84c699c2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3d198bf751ea451599ae38aed26d0024",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3d4fd17c68a0435e934c3183d301f4fe",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3e6b4b78c7584403ab31e7addae95ec9",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:3f55ced258614b8abd5c99a46578d366",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3f728853e440483c8b30e5acd2f33ab0",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3fe93a796a74465492f3ef8835e97232",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:3ff38d3083b3454a917c3351aee028be",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:3ff8f691217e4f82ad3aacf6791ee0b1",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4108b19bc6594e5fbcefedf009aef88a",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:41bb0c3c39384c7f8f68d7b152cc7485",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4230b87f94ca4c8cb29e2e08490d486b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:42373e5886474abca1efcec25918cfca",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:42befc33642b4821a21a52ceb04c2cdd",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:434366473e534ea394945bd768f2ce91",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:4351d9e248254b35a60afe79bc44f392",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:43555f372569460eb0f18dfad98b4599",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4358986b5cf8412c8e5f0c68872b35b1",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:43d6b45e7891437ca2a657fcbd5defde",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4447b4c2bde64849a9b090b96efb1cac",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:44a8956ca43a42b8a78e2c3489e55da6",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:44dafeb34b964e83ae0b819cd7ead133",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:45ba96ef17e2486aab866cc149c3fa90",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:45fd7305ef2943b896dca2977055bc27",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:4644e388a53c4ee39e1defe54147f5a3",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4675a2d5c5594d8b8b52b71aae4e4cbf",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:478a1a4571e24d9987eda3335b8b0541",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:481146c762864069bb316ad0a4d9ee1c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:483ad6148b9d423dbf2865f53babd84d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:48536b657fe649e380b37d4dd2af1d35",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:486deba591064080898979095fb1bc66",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:4892c3eb0bb245f9a377ee66118a1d32",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4910b1ded531439098b994db5c204ed8",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:495190662b3f402d85af4a6492ead22e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:49d60504e40348cf99a41640d0d53120",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4a8dbd5aef2443418cec84f01141c82f",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:4aba5d288da94e0997c1fb3c50de82ef",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:4aba95ae600b4286abac30404c96dfe1",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4c40ec200d9048348f7b9f9db121608a",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:4cab843acf8e41c9afc2097628f2aca0",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4cbdb4d2567c4cf5a8ede46e74fa1c24",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4d08557b3378413a9125d7b7d7df7c31",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:4d3170e623124643bc63bf5c9a0ceac0",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4d969c7b5e224e2c827f736973861050",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:4e227695e4784842a28e00dd8a2ed5ec",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:4e43ef88c7c74cdda4ba5d4da4a1a32a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:4e7957b21d834a8cac252a3bf39c08b1",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:4f2643738ede478da0656717f4a0c48b",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:4f7504642678494d9f0101be26831006",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:4f83712ea8884128a62d751755974fed",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:501d1d34568342cabfeaea6a4879e226",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:5032080ed0e44dcc872646fe8680e455",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:51104125fa9c407e9ff6de6ea5ba64dc",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:513cc83030be4864a09ce85b5f27e524",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:52c6ba18c9c143bdaa62d119864fe9fd",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:53ee6e010c9b44c9a45ca7cedda1ae8d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:54191ceff6664115914d1b2dd50ce736",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:544054bc25ef40f8aa42031094da64ba",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:54e523e0900f4186a7db36acec9fc6ab",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:554553ed00354aa28efcf33e00bce175",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5592b946026841158fc3ee24fa57b1a7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:561c5c1cb0074d89a8b1721e40e502c7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:56246fd982984a3d9abc4bc9ed446fb9",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:563ac3efad744fee994a3fb23d311fa8",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:565711096ba844aba813e57c34a4953c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:56f51cf6d9904cb3a664f4829fc68403",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:57a61b9b41b24b6395491c9a5ad70edd",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:57cd77c681424a5db49988f7df386269",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:57f2b00eacd74df092627bf84ff32ccf",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:58f362b3df0441e7a5afb791f11fad3e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:58f50ab510574eb8a0057cd67601a6f7",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:59a098683a2c464e81b2f55faae59c27",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:5a863e9453f44d0b93cb344b82602069",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:5ad64376140d44998a7a649b69b0d4dc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5b3f1e83456145469c337339bc5d0498",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:5b9fd4cd9f1549469f946cb17ace10ea",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5c162816f0264971814e2f98658c90d2",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:5c1abb8490764611846a2da1250bc4f6",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:5c3f3a54a1234ad0af3d9b4e8ace5f89",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5c7cc01b487d44c09e607a3c2a7a21e8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5d02906a0c944f62ba2acc66099e90b2",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:5dab64b7755e40999f221a1dda1aee2f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5ddd9b8a7a29428580dd6cb6402d5d33",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5ea4bf41fe554635b8e26b34a84d60dc",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:5ee2f7a541c7477c945c60fe90526d46",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:5f1fb26d8d9e450dad44f5dc98a90e87",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:5fa96b385ffb4a0189dbf61a1402e8fb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6148ed886df84657b8280395183edb1c",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:61508a2d10fb4654aa5668bbe2bae1af",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6193620d94114a8586edab12463e1c87",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:62409431de6b4ceba09880ea517d27a5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:62506a482dc442a084c3d8184d8d715f",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:62e2b9080fb14e0594c68baaf21ae629",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6310b5191ed14810bf8a70f7811be75f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:631dc35ea7564c10b422ee4789fa08ee",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:63a665d7b1d14bd1a4ac85a085ce65d3",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:63fd9c81d30c4b04b4fda47e877bc775",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:64091e50f646467dad57b111c6371449",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:64e0dbfaaf114f60be25bcb0d6f03ba7",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:657d684a2da44cf6a2c774742a50359f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:65c4829ddedd4eebab8a0643e9818e2f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6627d7452354452abd542c01bf1f5cda",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:663d8d255a354fc8aa80e3085981a4b8",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:66d86c6f29c54cd6afb7300f930a9126",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:66f24450ab4b40c0aea7bb0186b2d234",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:672a846f4e4241d9b6f77588e2f4839f",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:67b5c675240046f4818122c9ba47574e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:68336d368b1f4f9fb173e46308730c06",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:685a5ebae793420bb4aab0e22cedf860",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:68943a394f1f41fcad3ce721dd425b90",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:68be656faef44cb88aa3c593c3b329f0",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:68c4b05087ce4c6fb90344d10fbfde71",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:68d56653ca1d4713ba98edafd8854102",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:691f5bc48d76421cb5794badb695124b",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:69b69254acab4f7fa849f36d55c3b225",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:69c273a4af874eeabed33c9733791254",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:69de6dd603964aca9c964c813f3c4d42",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:69e6a7be0b1f4adb94ec657aebaa9859",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6a0da6bff33a49d68ba77ea0b105138c",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:6a6b5fe94c994d90ad3fc220f9976534",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:6a80f7d20c4a4d7280c4fbe96c83c0de",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:6aa0b47ada9b47e88bafc6d20bdba88d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6afab3323b2a4b18b28d0eeb7937123a",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:6b01abc3c1ad4c0683e107597e08b763",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:6d22cae89e9a46ac85ff036ced5e70ea",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6d4bc24089354a4683ac4bef8ee76b27",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:6d6d8d8b862e44058568a7770e9406c7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6d9d0f95402c4453a0fedee462ac063a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:6e3c924fb3c242758e18758d92c45ca2",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:6ea9f94acca644e79e8ec345573b81d9",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:6f7ca0d6202c47b58d9bf572a943f43e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:708dc6b766494324834caa9ddb3986b8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:718d0100173a4190a56ede44ab9ee1f9",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:71bebd9e0a3b45efa70a5106f3870cc5",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:7220dbd5f7e44c2fbb6c9e03c8e53529",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:72398141a61842e2819da489ddb22037",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:72769687efce44769fc5696557d32363",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:72fce121948a4e358ec0588f9d95081c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7306456659e64a89a74b8ed2d405ffeb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:73b89345a3e34d7796765ad257021553",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:73d29a8be20741fbae5760daa6c9857e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:741aac878ed04f5d95fed8fc64cf7433",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:747996173cdf4641824697449368e561",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7496971572d647cfb5f621db220e18b2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7519219e3d0a412891c411985473e613",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:75993489454a4740a3ef89941437896b",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:763909579b4444bab69ed8cc7d63a0a7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:767daac56fa146dca8e133efe8d0f224",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7699ce30de4648bd8510e01cccf8b614",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:76f3abfc20b044e19d534164441962f3",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:76f861178b324275bf0297ff61699b1e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:77109cdd222d41fc98ecf81515515126",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:773cdb3bab314679bf4468eade158cac",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:77993eb6863f4a538242b6e7bd191040",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:77a1c05c6de4445f848823bab34a53cf",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:786ef48daf1e472bb13b25058a724528",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:78f6c3dec78f40dabd10dddcde28eecc",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:790e7164bcc040c8a35b3324047916a4",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7911d26f51d44f82a2cd666e24fec6a0",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:796aefc2537043aba5e0c950b59abe91",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7975352928144089910a2a00bf45ad19",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7a0e1a362f7d4a10a15d05aa68d6965f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7b440ffb40a74e2cb20703f3eca424ee",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7be36d9971b2470db4c829aef975b988",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7c1bfbebfa704b08ae65936c27fb9ef8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7d532462741545dc99094ddce6b0d9c1",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7d58f74b651a417590d1da3b5d586dbc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7e0f8f991b57417395063c0cb01dd5ae",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7e7e006f37384c608707ca5719618008",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:7f11d53ffab94eef941a7c4928f4ec19",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:8014a94dd5c940ad924eeca3c8bd5377",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:80acad34d3ed454c93391b562ea2fad9",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:80da9c4225454c9492f38ad079375a73",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8124ac313ce34043b6390a868c429354",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:816bb8d49a724646a407ec827ff319f9",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:819e1e5b7ac64088860d9ea5d1315c90",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:81d820736c7e4a438085b873d990ea27",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:820683814d0e4f09a6478f94dd407e22",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:821e31ac3bdc477d91e7b856ec51a63b",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:826b69c2097f4617809c110b19925ba4",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:8286975434f14cc9b1b9db4846e3a8f5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:83989b0e570649158a2e813b6596c4e4",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:841d13ce473e4a948f3f8a7551d39c48",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:84bb720f0a6a4212b74fff3b4f22d18d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:84d82a5dd5cc4e17add378cd8517a65f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:84fe550973674b43bea4d3a6b7632740",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8529731c80874c988f04a8ff290c3219",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:85cd8f74f4b14ee2a6435b3a1f4be63c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:86bd218cb8e5416b8fd29d90c0a233c4",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:86f893dca62c405fb81e4b83692d6082",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8755f8ae5b35428fb2834d639d5055e2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:875a0819739c48caba123452f9117fad",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:87aa3cd0a00241d4bb657d035d42c9eb",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:888ef084fc1b40b199021febc5b841de",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:88fbfcc2d9a44b729eb35526802040fa",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8a0341bea6d24162b7ff50f7840c4f1a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8a6a3775a6154bfd8fc6963878058e87",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:8a85bec03df54525ac65ab5f55ab0077",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8ade3a71673d4785a9d5cc370fdeb4ca",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8c1fe536677544c3b8c3babe2d4cf915",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:8c21e495b43e4dbf802b3e762ab00f54",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8c84c86831ea4ab1a4cee828a55aa7b6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8ca670603fb74897aa83271f040515e6",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:8cb94d069cd0477298c7be49633a54b7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8cdcbef5c5f34d29b2ba42fa1de6cf97",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8ce65c41fc4a4c9abd82f11d97228f16",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:8e228d291dcd404eac5f729d70928e83",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8e3baf11c3f940d38102fe943fb243fa",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8e918381e5024d75b5f70df399c3965d",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:8f1d5f56a54e4d4f80672709f172b149",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8f4c37e70f6549c692c2010881360991",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8f81faf0f4d64feb9f14afeed388e4eb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:8fd991c0bd6249deb2f542f307d687a7",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:8ff7b2422da34caab5df1ff1a3d26ae7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:91061e9e5cb2441e84969e5cdb75e397",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9156de5ed03d41b9b780546a9fb5cfb6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:918283ad51d640f9899aacf3b12a4fa7",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:91ed819cde04448eaa169546d752cffa",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:9239a027cfa84ec594ed8b7096257a23",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:92af397cf004444a9e92640d14eb5937",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:9364db15730b4046b90e2a9855786057",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9395b335de24422789671f9ffb3ec126",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:939aa6f254e249ceba1658dd836c0996",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:946d227c349a4597b83b205db89fbb22",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:959b1f2802cf4b35a8457c1c4e4c5971",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:962ceb293d2741baa28ab1b5ef80cb43",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9636373cda25435697cfed5d8821f4a6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:971c964768b2457ea441f441b8d01d5f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:9746af13ddb24eeca51f08049a20f6cd",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:976e915a33bb4ffea0e1249f3bc0db97",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:97ea9e52329b472e8c1769c492ee0041",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:980b6f46a0cd40d4b3f42119c7e60304",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:983a24cad8b5409ca9d650b7cd99b71a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:983f2ca6588f4dd7b3f109a81f9de3b1",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:986d4ccc980142e8b0f084bcb6630c1d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:98b400b7913a433e99153d38a9b3eecc",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:98bbae6b7b9e40e1be8013f7395b5186",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:98cf0a96061d4880a276c715c4c54711",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:992016b3df994bd2bb91e68202b32dd7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:995116999ccf4d298056914dd4516e4f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:99c0d176a39047d3b8d35188b2584dca",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:99dc0be8d5c648f0ade44f697103d606",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:99ed0b0400b14f478767618839430f26",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9b5aa288eb824a29b18f33c7111aee50",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9b613323f31340b4a4715e563b1612f0",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9b8728bd2918483b899e8202cb7f5e7d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9ba0de1811d74d1cbff033bc71e3c39f",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:9ba6e442f0514f70a65eea1788405a6f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9bb8cc2dfb264601b8a7fad9bb636d4d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9bc6ed886b5240be89a294e01c7d1826",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9c394de0f20747b1a76105d583c3bab6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9c411fe3889a4c888b14abf821be04de",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9cf6b130805a4733a885dd0578656b56",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9d3720286f3143de8e70906ba51bc1b1",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:9da562bcb36e40f794440796e5954095",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:9e477b1fa0da4bd4a3ed22d204d03ca7",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:9e8f305bcd1144b597372d682b77f969",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9ed13df3358040dfb327c7186b8d4f32",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:9ed4d32c9a794368adc2b143690ab2c0",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:9f26d4db37fc4cc4a86d9cf42e671057",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a031305d8d3a49749cd99005cdf74fbb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a0378a767e3f49e0805dfebfd4a5c48b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a03c2ffe871c41fc819d2c4a919ef735",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a07915ade69e4fbb82dcb5a78dd90b64",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a0ba5d108bb84e57b16a9762851835d3",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:a0d58005472241b381f0dbb0aa9a94a6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a170fa01b76c4161807b72c46b7ee1c8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a19bc91216494bb494a863cafeac1cc4",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a1caf0e6e191403cbf7b564890009584",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a227f9c12ab8401d9ebe17e2fa8bae58",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a2d723dde07a49e8b830cc3c90435c93",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a2e3901650e44dc58eb0034aaf8255b6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a315cda483c7432099b2c940e033b94e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a347f0d80f894b8aacaf1bf429446880",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a43298dd070e446086d8bafe0014208d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a4c0bcaa21474bdeabc62ecd0e337e33",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a4c196a838ec42fa803248a7c5f93651",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:a4f3877e44884b1cbe416f2402103c16",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a55f58d19c204d6a8c8adc28091e6ced",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a57922a8fc8d4dff9590aac7a5fb4be7",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:a5ecbc86b879476699bfec5f35851f5d",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:a61c806a7671403db9b672f13036a696",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:a76c71abfd5146869b1ef12d51b2d0e4",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a7ae34085d4c4154bf3b8f874845d976",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a885273e18c04d9cbe9a21f1509c1d87",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a8ebf8b6a7da49e39e0942bccda458af",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a95a176ba18f421e8b8c715790aed03f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:a993f849e64b436e93aa48ca987522bd",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:aa02b64433be44bbb99f01f7147c81a0",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:aa4121ef947a4ed7b2212914cb23f1ca",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:aab0c77aa35448b394f7cf0845fa5560",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ab1496b869794b31986c3651d7386a2a",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:abd657b2f8674bbaa1af995f3b76eae5",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:acd952096ca74fd79fccdf67e8abc0ea",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ace3088317c04270a6595898c2242d98",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ace8f3a17acd4d78a686797399cccada",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:acf5b83e24c0406280b5985576f9cbe7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ad7be02f57ca425fb482b856660cfdd5",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:adfdabd53f424c2f978c85d04b97c029",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ae7037f674ba4b75bef9c72ce30668d2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ae9d68540c4e40e783cbdc6754e1a3f0",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:af0cd935ab474a93a8e41799a197abae",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:af459e162fa54bb693280b8e15bc2159",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:afe683f9f4ea4fb7ae00bc54b63cbc12",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b004c94004c1480b8cf8a9ec078eda15",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:b01409181c7249a89e2e3bd4673ad0f4",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:b12efb4bbedc4d0eadce90e06c4a088e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b166cac56b754af9b89a68a6edf94327",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:b1bfb3ae14da4b17863160084927e390",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:b1d5e37f51a2415f8ec0b9145755895c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b2006862229b48cda5c321e1e7b0cc9e",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:b200b211a60544d18d562d1a0a6f378e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:b205f2ef469f4e58b20efb00cd23f466",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:b23c37b019824d54bd5f6cfbdb024dbc",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b41c9b1c3a0444d9bc94be6fdaebbdfc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b4f396883d3a4158bea1c271197c6777",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b513a62fb3764f409002a909be281c8b",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:b530bfbccd594ff999d31a199f91f3bc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b548214bc5d347cebc657addc9e1dc1d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:b55ec3441c194e82af8965cc337dfd67",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b62b1fb0e1c8420db9ca43a2bfb9a3a3",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:b62e02e585784b9b9d542adb3bcbe876",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:b67d6bd24b6e4d4e929c2ab4142e8958",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:b804540caa4a4221a59e5bcbdf316384",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b8c94da865c74604b2720a0bb2847189",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b9d23ff9d4514ff6b7e97b79a77b827d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:b9dd03b271ea46839ce5f282460c4641",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:ba548dd876d74e86bd4aec0ab13fa47d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ba9408eb5e6a4f2a9405ed48fe6cb672",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:bab706e2d44f4cc78741762925a409ed",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bab7259abf134c35a2e55a95d7f4bc66",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bb53a72575bb4143a4e75fdb626720de",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:bb797c8ed6994254b91eee0fe92c5e19",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bb861774c0544aacaaf18c01af5cab45",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bbce3f39248440c4a772811cede7d30a",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:bc3495a80bd44930ab75090ced62d289",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bc732798ccff4fecb7b21e66ab7d61e7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bc7db414f5874af2b26199c3db0303cf",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:bc95503afb7d4e15a545de80502e0620",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:bcc91dc673444e1c8eb363a1c6975ce1",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bcf8ca2ebcfa4f9c8f7c5f234e54709c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bdbdeedd88564e40ae9d2b3ad13100b7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:be0d563cb5b0407fb1426e223bc74d88",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:be950695a1604db98bb17d272dd203cb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:beadf1419b594a039d00658aea10bca0",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:bf1a29b112324e40bf6d579ec7b4fa65",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:bf67c24c254d45299b61f203b9ea2602",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bf7a9ddc96434191a56d97fad9d8ee5a",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:bf8071e82b124733bbec85e38d8b63bb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bf8f5c071e9145f991adf068c87b4cbc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:bfaf3b1950d84f99a07363294d2e33cb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c019ebbbb6634891ad772ef05d38a902",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c02cc4b1bd5e4eb68fcda8134fc43d4d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c0baa13e39f74675acf88b2c488bd557",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c0bd83876a1f4067bda216784f8f91a9",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:c0c5560526f949f0bf9965abdcfd03d8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c11a4f5fe2b04e75b52ec606ba4c5f83",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c1726165b5c34110bb47623fead8e7ba",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:c18c75f7bfa84b39814c999ca60e8a73",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c195d186fc7844e1bfc5bf25bcdba7ca",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c29ba8b163ec41b58302aea86e58e52e",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:c33171aac6224961b16cae644f65f5b3",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:c3499d373e8a4dfcac66e07bfaabc94f",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:c441ad9909e1445cbcbb9510ad854378",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c44fa592e10d4819a14f7df4f76a854f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c450ca4f44ae4e0ea3d17552073109ab",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c4b2b052bd7e4f54b15c89d36815a788",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:c4cf826abe4b44ec9415c9a515807e32",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c51f729110f94e4c9b16f5a1b2e36f00",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c5e0e372fb26458c93450a36937264e2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c6da46b6e5134e00b931ef4f2dc170d2",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c6fc7269e1c44878ab6caffc51d2f3f4",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c72bccc2986b46719ae91e7d0e0f8da0",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:c75562fb73e846d59789a99656cd77c9",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c76c44b5c7dc4584979ddf96d8888a52",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c76dadab973a4dc3aa064330bca8564f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:c7b72e716f6d47bea74d1f63fd956011",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:c944654e678d4525bfc50c07ce671095",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:c98689e49d324887b3347b309ff2060f",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:c9b5e96080c540c1b0df881c1bd6bc94",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ca5a6995a0c349fea98570fa9c4f9b89",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ca6815a1036e49b6b0933a206137c771",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:caa61d9888834cce8d1b66f3b8fbc6f5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:cb270b6d37374c08b8536af30c6d753d",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:cb814736dd5e45fba8edb10eac261086",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:cc1d47dcebdc471e8043bc22c0a245f2",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:cc2ad323775f4497aac7f4fc71632384",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ccee475ccdbf4bcfbc4d6f9f3aaf7976",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ccfdbccc1dc74cfea36a8a408f4a5819",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:cd88b94d93284e73bf366d3ef8a1b883",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ce4487067bf74cc1ad7a5b43b4744333",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ce62dad4bdf745c2aec6f1c6fdd94ade",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:cf7319a36e264186b47ae38066ea19ce",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d001ea909789439495541eb782e07981",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d096d0fe060844f8bf513add2519e5de",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:d19b11a507264faaa3c1f5e3a55215e9",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:d1fc5d51841a4b97af98671ea0ac9f5b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d2743b5b91f64052a0f509dafec2abad",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d29d5b79926140258b9500b78c6ccc16",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d303c886bbb44e7fb91a71a5bbf6583b",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:d3db3c6d4ca1444fa51c124cab20887b",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:d3dfee3594c14dc9883243ae46f34407",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:d41a8539b2f1433893507a7df42313d8",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:d457ed67f6da442cb00ad33394281b60",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d57262f84f104d329c9708428a15b2d9",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d59d84d215364ca1aae44915b883bc19",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d642b0f093564ad6aeeb867ff6346400",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:d655721c78184a029603cd02a3b82455",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d71e6f79b7dc4dc0925d0443eba4da0c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d77cdb4232d546509f1522ef686f1a17",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d7ec28ffbd394c169129493af7074adc",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d85516050f844589b531455fdfdd1dbf",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d865bcab28304ec6a9956621565c18f8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d88ec97759f94d2e9fb8955d7ab6be4e",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:d88f33bd4f024004998e38a7ed3944a6",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d8df5a7524e94ca59e34be61fcd54406",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:d8f56dae218341bba5b498649f079182",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:d8f7204985204afb8caa5c9d4447032d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d912278145e340258121cfd9edb827a4",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d920a522fa4b4da787b49352a687333a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:d9a8eccb9b7a424db9b39724896e8a3e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:da8c0dc6ea384b1a811b9133b36fbd3f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:dab4288a9da246dfa7871608fef2c05d",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:dabaf3f4fb6d4e0cad982272791b3514",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:db5c9e95d59242d8a6918648d2cc58ab",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:db6de952bdda4879b3c0b0253462516f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:db9ead8ad8ba44008c1dd5af31de94fb",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:db9fd3a38fc543ec85011d7c7e5d0218",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:dba618619cee4e9c8fd8bc14c8c41c9e",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:dbb34faaa91b43c2bee9ac15485962a8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:dbbbcb96f23141c69425fd4fbea8fd34",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:dbc051fb25f04785b534505c7a1b1849",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:dbcbe44254ca40d4b7a7d0171c6b980a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:dc157aeaa3d844c8b2ca41da02ae16aa",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:dc7ceb53b52e4067bd5fb07d1f1ce65c",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:deb0832447ee415e90e6f7a63cfedb05",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:df5b3b43f9d1409a96bc43dbfcf24593",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:df7e1f3f18db4dfba2aaa822b22be2b9",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:dfee4ed79322432a8052a80bea8e9849",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e078e34029b443e1a1d788a6e8af0d42",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e1a7a763e01544a49ac1f2911f219d48",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e21c91bedabf4b97a272c22834747ae0",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e28949e1fd1449498721ee8de0989746",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e2b62cfa6f244da6b47c2cc9c26b122a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e2ba96abf2914cf4a5aaba7ecde2cc4a",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e2bd575fefdc4d3f98dfd908b930f057",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e2c0b43578d6442689ef24ab138b786d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e3f00fb4dfb14cef8c71cea0ecdc8f9e",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:e4198a77ae7f4231be72f0d8b2f9caee",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e468e127c9124fc185827ca740fc73f2",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:e484c4899ba44c90b58a7f6e6421eab3",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e568506ca77c4d3c8bec4eb27a9f60a5",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e58beacf9a4542f4b4f8ed7c46dc3b16",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:e5f0b5c59dff453a994c79d433c9561b",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e627e5246ee94575b09b9b393781999c",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e665d0ab97944fd995fffc7adbdeb054",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e710a482a41843f7bba93a2f9f951ed7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e755c87abd41483184849f8e742407c9",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:e7c855f195064a0c9a7f0e9e07259a31",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e80e57ca9403440493199647f02a62db",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e821c890ce814e299ea7b4eddb269fa5",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e899cec0f7224172a2b94f60c94953d1",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e89b1c212fca4cf791c5f30d3d6bf8b1",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e8c78cc5111644c3912d8896290ec24a",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e8ea32d1ff9a4f4f83880ca47851f59a",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:e918c5e35af749dea56d15414077c70f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:e935d11a2e7e4c01926b340fee343dc4",
+      "role": "validation",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e9de249d8b854ba89ed7cd257fd658fa",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:e9e20bbf52b948c3844065d674c44d69",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:ea89e7dace8f4c41a69a3cd924159a2e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:eb3ce38a2dc14ba7bd3ee7de18164647",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:eb4b118bcb6049cf83b4ff3ed8ceb3dc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:eba7e30313b8455e9b3f8df9b3e15469",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ebdf7606b8d248f4beaf47d670f43ea4",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ecccdd4956954cfb96f03312373ad0aa",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ecdbe7e5cec842878a23e1315095725d",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:eceb49f398ee480188cbc98f44dadda8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:eced05cda25a4149a9bcf3d6f3a4bb63",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ed0ac996d3fe4f299f8d26c0bf058448",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:ed672b58056a4a7aa97144b6483be99f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:edb3783edd384d6392bd16056c602ce7",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:edb4877293714bb99a28e1cf748bc314",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:efbe3b573f2848c0a035e2edd33888dc",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:efbf2fe67f204eb0923421e74d2e5211",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:efff83d047474510a1d53a3550ebe20e",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f007cfb457cf45a689bc3b824c2a158d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f02652af9a9b48f5aca7d7b67c8fc93b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f0d4ea15fb404b97a1af4492cd2fb11b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f10ddc5862d6474eaa3d4f33ea36a9eb",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:f156369c4cff46caa40e244a4349c6de",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:f16ab35b035c44abba51df423de82b37",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:f1b4769f96914f1f894e265ddfc64cf4",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f202073e44604130befcfd66a3d4c15b",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f25aca7ad23c440493ba0bcc2f7afea5",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:f339137ac4f54114805f179aa2d684d7",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:f3b8d2ca90df4a36be0f246c36090ba6",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:f43cb271306b422a9e6c6d516701ce38",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f4dd89f13e0048d68928d65cd9f2e1dd",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:f4fda64a311547b79efa0cbad8e83df8",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f4ff2d38c81543e0a76da869788448b6",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:f5131d06c2ec4e2d86d4fc584e79c289",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f52c1cff03be4c85bb769cc85374bce1",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:f5846f5b1e184b9bbb3c27f637c03590",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f5c6053392b94d94914ad9ba8c71b223",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f62c3969ba3d4fe08dd0f7de252f114f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:f658c77b70514a6d888e68621e923d27",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f6cafad575e04607b5b15b6b48d2a13c",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:f6ef9af1df9d480c8af5eff84b9a788c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f6f640a647c34c76a7093ee7acc78b67",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f77cdb5d6c5d41d996d45ae1e34fce8d",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f88657eae1a14f67a111f68e5885e209",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:f8cf139172eb44379c7296a2cd42cf35",
+      "role": "validation",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:f915e841c9a54afebf066546da2cfdab",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:f9760fe603194e9b9498b72ca0be91ca",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fa20daa9e0c64237b3e9f8f995a91712",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:fa963f19f2504e85a85cbdf27d693803",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fac97fa62a8c42168793de3577c57345",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:fb02de3d04ab4a589329df1aa266c745",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fb4164e5a10f4a858549f62a7b11eb39",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fb71b383d4db42c8920fe7258121ba7d",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fbd768c6261047b695d91351e6074924",
+      "role": "validation",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fc5e4e86f9bc4df2990a53de04791f41",
+      "role": "fit",
+      "decisions": 1
+    },
+    {
+      "episode_id": "teacher-episode:fd0cadbae0ba4d6ba2225136e40b4bf0",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fd4b3a1c3cfa4fc48db263bcdafbec2f",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fd79ae3e32554e42b74670c4b6b95d2c",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fdb0514f57ea483ea57646f3b56e4543",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:fddf557a94c54a719d4a775226ae8094",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:fdf09af17711455aaf93e6dc2f52862f",
+      "role": "fit",
+      "decisions": 3
+    },
+    {
+      "episode_id": "teacher-episode:fe386dfa586e4c5f9c2ea1d0e16ae746",
+      "role": "fit",
+      "decisions": 2
+    },
+    {
+      "episode_id": "teacher-episode:ff320c0e378245e1a06c57ec04566384",
+      "role": "fit",
+      "decisions": 1
+    }
+  ]
+}
