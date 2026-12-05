@@ -1,0 +1,47 @@
+{
+  "cell_predictor_72_decisions": "13cf68fd576cee5e5015da1b7035fc11c6c96b4e45cb480440e05cf6fe0b54d8",
+  "cell_preflight_receipts": {
+    "HC01-C0": "2ed3c062cf0547ff8a546b9700c45f34c8ea8aff25e790368e21272e431ded63",
+    "HC01-C1": "f222744ab8d00d6d54fb217ae997c75730f2ca66f7010d7d69c8e16955bf6120",
+    "HC01-C2": "ffcdde301cca1275c3092c392ac265cf1867521a155f328b3f32c862933fbcba",
+    "HC01-C3": "858c3ded9ab0beb7a50700a4e1e3475d7bb9e46c54920fae2054f754225dca04",
+    "HC01-C4": "c0249d1356b346c033d0d7380fb3249ccc7362e0244d9bb50b89852be42734cf",
+    "HC01-C5": "7d1b892a6b79250fa06673bedafeb513fbb5c2a404b4d62782423f57494942b1",
+    "HC02-C0": "4fb3cb7bae018d7b2c75e8c39dceb00b317dd6b168bcef98d9d23cdfaf6f5338",
+    "HC02-C1": "ef50c4e3f9e9ac58af5b68b7b3cd74d8ec9a88c453bf09eda2616cb559d649e7",
+    "HC02-C2": "226096febf941c0fb93060d8543970a3c256b7f4323efb4b89cf3de4f21d0911",
+    "HC02-C3": "5ef4a4fe849866e15b4737f75b311e2f6ada007c7f555e2084261726b91ac6d6",
+    "HC02-C4": "c3e86acfdda0727ffd01fe54e0241a7eb5b1628226ed01c9fb0ac910d2c9baf5",
+    "HC02-C5": "063b0253f1c442ea868ed6657b427d37443ad32a7a7222e04d8c7a97e6230855",
+    "HC03-C0": "d84d6daed6cdbdb3270d558922898e1889cf1672e611b1ff2048c5bc7fd016a6",
+    "HC03-C1": "b4106672efcd5941babd839e5a0e3b58a9a87f9453c2f2797fb20cb2a63536f9",
+    "HC03-C2": "90cc0ee7d7cfc56a29da145ac5c3f38f732c48ae9a92e2a9dda89f870fb04673",
+    "HC03-C3": "5995f09304d0f50fa0afc2d7cec5fb3d21b94141ba50dbe4236e9abe0ea8c954",
+    "HC03-C4": "760159e62d4fe7908bc0b4c7011e01a70f9b3b5c673e35f7e9e6da84bbefbeba",
+    "HC03-C5": "bd0f13aa372f08285e0d848b560e6a3a56afbd559e4e318cb4b146ddd717adb6",
+    "HC04-C0": "160ec18f78ead5d2412eeaac60af11c4d41642ee8a4a1b89cdbd4bb118e4c9e3",
+    "HC04-C1": "12e0659bea46ddb9700545cbf673c69f55fee53daeefe0dc60d0a8350b3d74ef",
+    "HC04-C2": "8ecb37bd61fee8aaef0869210c9621789a539c97fce0dcb0af8c38b0df5482f0",
+    "HC04-C3": "b2bfe80bb046449573af9ff0491ec68807b6b12f00af6cbb5dbe4b02945abcec",
+    "HC04-C4": "3b3e6d0bf6f5b21d395d0c73b99543bfc8f34fc8e0353732b065f4ae5d5f02d0",
+    "HC04-C5": "cfb96cb5b74c95d05d084fc72551fc5679489f28a31475d84ced860f93ecf9f8"
+  },
+  "cell_roster_sha256": "4d6d9ea3af94b042de5a048f04dfcff0bfb8d36fb380c58615a58b5aedbed510",
+  "public_106_sha256": "f2d1761f65e9c7fede3e927c417ea8fa757a6f5e46a60290fb583ac483d4e905",
+  "release_tag": "v4.7",
+  "selection_commit": "9854712f52a0b133ae5064ed9062e75d36327a3b",
+  "selection_rosters": {
+    "cell_episode_split.json": "5cbfb14de7ef46e42e7e5cb84578736fd996229ef21c095d1e35408843968885",
+    "transport_episode_split.json": "d93dd7710d99b48d3870fde85943fd4299119bd39781693e3297f624fa864e44"
+  },
+  "selection_source_counts_commit": "c2b9cc1",
+  "source_hashes": {
+    "revision_02/branch_probe/result_manifest.json": "c32b083a5262633f3b9fa17e02755979f6aee2024468b7920a9e95391381536e",
+    "revision_02/branch_probe/roster.json": "500269054aac259840f5173ebc24c024c94d147f105ac2538954e99be871e92b",
+    "study_b/environment.py": "7a218a72f69ffe823357a4d456cb5e7d9b95e307396f28deadf2cf2334e7f062",
+    "study_b/posthoc/late_stop.py": "6717feed0d9e89d206c216fe55b34059d155731505ab77892c1bd990670fe872",
+    "study_b/run_pairs.py": "a272b75f197b3cd219d03e7d53002b6ca28b280e3449acadccc1f1bd0643be8b",
+    "study_b/skills.py": "90644691a4d62b7d355327f86b0f74ef3143c6bc638a012fd56129c35bb55346"
+  },
+  "tabletop_camera_pair": "2007781f0312d580c5c9ae06274752426aa0d740208ef419d98af61bd5b8b955"
+}

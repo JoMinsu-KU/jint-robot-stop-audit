@@ -1,0 +1,60 @@
+{
+  "context": "Prior historical outcomes and reference layout admission are exploratory evidence. This recorded inventory accompanies the prospective policy-comparison design.",
+  "current_fit_controller_status": "WAITING_FOR_VERIFIED_OFFICIAL_WEIGHTS",
+  "historical_first_manipulation_receipts": {
+    "all_first_deadline": 55,
+    "different_endpoints": 118,
+    "frozen_error_all_first_deadline": 30,
+    "open_clean_all_first_deadline": 1,
+    "sync_error_all_first_deadline": 24
+  },
+  "historical_search_accepted_in_full": false,
+  "historical_search_definition_sha256": "a95a0b93430f11460212ceba644fcbaa1049c55f1cb0a1779ebd9c19ccbd4692",
+  "native_completion_known_at_snapshot": {
+    "frozen_error_0006": {
+      "all_checks": true,
+      "current_label": "I",
+      "sha256": "d33ee18044ec31c2c73f7774aed28899aa40e377e028a766e96925b3c7b8564a",
+      "visited": 685
+    },
+    "frozen_error_0011": {
+      "all_checks": true,
+      "current_label": "I",
+      "sha256": "324e52a15990f3830d4d1cb0ddcd6fc5b8a10c66324f8533a97bc13de95a26e1",
+      "visited": 600
+    },
+    "frozen_error_0040": {
+      "all_checks": true,
+      "current_label": "W",
+      "sha256": "03b039b0c9b2921a5e9ced0e9aee78e95c25fea135fcc3c82229d027bbf03809",
+      "visited": 2
+    },
+    "sync_error_0006": {
+      "all_checks": true,
+      "current_label": "I",
+      "sha256": "1280383a6b4a38d127cf865e5b3fc02a879ae4d617976b7079f4d27172f38cd2",
+      "visited": 710
+    }
+  },
+  "new_policy_comparison_outcomes_inspected": false,
+  "original_direct_and_refreshed_statistics": "Already published and inspected in both local cohorts.",
+  "recorded_utc": "2026-12-05T04:01:20.740814+00:00",
+  "reference_geometries": [
+    "HC01",
+    "HC02",
+    "HC03",
+    "HC04"
+  ],
+  "reference_preflight_counts": {
+    "justified_abort": 8,
+    "success": 16
+  },
+  "selected_new_adapters": {},
+  "training_artifacts_present": [],
+  "upstream_snapshot_state": {
+    "llama": {
+      "complete": false,
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+    }
+  }
+}
